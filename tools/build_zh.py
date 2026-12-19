@@ -29,8 +29,8 @@ from strpatch import Image  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'work', 'source', 'disc')
 TR = os.path.join(ROOT, 'work', 'translation', 'zh')
-TRACK1 = os.path.join(ROOT, 'disc', 'Vampir - Kyuuketsuki Densetsu (Japan) (Track 1).bin')
-TRACK2 = os.path.join(ROOT, 'disc', 'Vampir - Kyuuketsuki Densetsu (Japan) (Track 2).bin')
+TRACK1 = os.path.join(ROOT, 'dist', 'Vampire - Kyuuketsuki Densetsu (Japan) (Track 1).bin')
+TRACK2 = os.path.join(ROOT, 'dist', 'Vampire - Kyuuketsuki Densetsu (Japan) (Track 2).bin')
 OVL = 0x800CB800
 OVL_LIMIT = 0x800EE800
 OVL_TOP = 0x800ED800

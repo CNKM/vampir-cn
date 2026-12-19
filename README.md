@@ -6,20 +6,20 @@ PlayStation 游戏《Vampir: Kyuuketsuki Densetsu》（ヴァンピール ～吸
 
 ## 你需要什么
 
-- 自己的日文原盘 dump（Redump "Vampir - Kyuuketsuki Densetsu (Japan)"），BIN/CUE，每轨一个文件：
+- 自己的日文原盘 dump（Redump "Vampire - Kyuuketsuki Densetsu (Japan)"），BIN/CUE，每轨一个文件：
 
 | 文件 | SHA-256 |
 | --- | --- |
-| `Vampir - Kyuuketsuki Densetsu (Japan) (Track 1).bin` | `32381c58de0d9fa79cc3b64397f2a8da03111e9e1af28edfc51bc546e74efc4e` |
-| `Vampir - Kyuuketsuki Densetsu (Japan) (Track 2).bin` | `09d9237b71348e8bc480529bf9f798fa1a05361634f8df31ff5ef42a42f3405b` |
+| `Vampire - Kyuuketsuki Densetsu (Japan) (Track 1).bin` | `0151a010f34684334d6398f81d7438ca73d397421e1eb1d0df57d11820c6e6a9` |
+| `Vampire - Kyuuketsuki Densetsu (Japan) (Track 2).bin` | `97b2e9112d03db59fca943cf74e21eddbd507636e41bfa0d03d92ed4182187e6` |
 
 - Python 3.10+ 以及 `pillow`、`numpy`：`pip install pillow numpy`
 
 ## 生成汉化盘
 
-1. 把两个 `.bin` 放到 `disc/` 目录（文件名与上表一致）。
+1. 把两个 `.bin` 放到 `dist/` 目录（文件名与上表一致）。
 2. 解出原盘文件：
-   `python tools/extract_iso.py "disc/Vampir - Kyuuketsuki Densetsu (Japan) (Track 1).bin" work/source/disc`
+   `python tools/extract_iso.py "dist/Vampire - Kyuuketsuki Densetsu (Japan) (Track 1).bin" work/source/disc`
 3. 构建：
 
    ```
