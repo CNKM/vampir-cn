@@ -1,5 +1,8 @@
 # 中译说明（Translating to Chinese）
 
+> 注：文中提到的 `slices/`、`done/`、`assign/`、`reports/` 与 `glossary.json` 是翻译阶段的临时文件，不随仓库发布；仓库只保留 `rows/`（成品译文）与 `glossary_zh.json`。
+
+
 目标：把 `work/translation/zh/rows/*.json` 里 22,119 行游戏文本全部译成简体中文（底本 = 日文原文 `jp` + 英文全译 `en` 对照）。
 成品会用 12×12 点阵中文字库渲染（每个全角字 12px 宽，与日文原版相同）。
 
