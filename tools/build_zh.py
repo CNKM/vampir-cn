@@ -56,7 +56,8 @@ CH_FILES = {
 SHARED_FILES = ['SLPS_019.32', 'DC/MCX.BIN', 'DC/END.BIN']
 RESIDENT_TEXT = ['M0/C/M0B.BIN', 'M1/C/M1B.BIN', 'M2/C/M2B.BIN']
 
-# same as tools/build.py
+# 起名网格沿用拉丁字母（原版是 5x18 个片假名，OPN.BIN@12B8，最后 2 格是「決定」）。
+# 2026-12-19 试过换成 88 个汉字 + 「确定」，用户决定起名输入还是用英文，已改回。
 NAME_GRID = ('ABCDE' 'FGHIJ' 'KLMNO' 'PQRST' 'UVWXY' "Z.,'-" '01234' '56789' '!?&  '
              'abcde' 'fghij' 'klmno' 'pqrst' 'uvwxy' '     ' '     ' '     ' '   ') + 'OK'
 GRID_ID = 'OPN.BIN@12B8'
@@ -314,14 +315,17 @@ def build(version, pages, out_root):
     # ---------------------------------------------------------------- gather text
     codes = Codes()
     fullwidth = set()
+    # 全角拉丁字（起名网格、LETTER_ROWS 里的英文名）用原来的 Shift-JIS 码；汉字没有 SJIS 码，
+    # 走下面的 add_text（0xE0xx 码），不放进 fullwidth（否则会被塞进 prefix 挤掉字库）
     for c in NAME_GRID:
-        fullwidth.add(fw(c))
+        if vtext.fullwidth_sjis(fw(c)) is not None:
+            fullwidth.add(fw(c))
     for c in fw('D'):
         fullwidth.add(c)
     for name in OVERLAYS + ['SLPS_019.32']:
         for r in load_rows(name):
             if r['id'] in LETTER_ROWS:
-                fullwidth |= {fw(c) for c in text_of(r)}
+                fullwidth |= {fw(c) for c in text_of(r) if vtext.fullwidth_sjis(fw(c)) is not None}
     for c in sorted(fullwidth):
         codes.add(c, vtext.fullwidth_sjis(c))
     if None in [codes.code[codes.index[c]] for c in fullwidth if c not in ('\u3000',)]:

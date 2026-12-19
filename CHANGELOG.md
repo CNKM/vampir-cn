@@ -1,5 +1,19 @@
 # Change log
 
+## 0.1.26-zh - default names 克里斯托弗 / 杜兰 (2026-12-19)
+
+- Default player names OPN.BIN@13A8 / 13B8: Chris -> 克里斯托弗 (5 chars,
+  the 6-char branch), Duran -> 杜兰 (the 4-char branch).  The name-entry grid
+  stays the Latin A-Z/a-z/0-9 grid + OK (a Chinese 88-character grid was
+  built and tried, then reverted at the user's request: name input stays
+  English); the prompt stays 「请给出名字。」.
+- build_zh.py: NAME_GRID / LETTER_ROWS characters only enter the Shift-JIS
+  fullwidth prefix when they have a Shift-JIS code (cp932); CJK characters in
+  those rows keep their normal 0xE0xx codes.  Atlases hold 1319/1319/1319
+  glyphs (prefix 116 + rest 1203), 4 slots spare per chapter.
+- SLPS_019.32@6A0 (直系がいません / "No direct servants."): zh 没有直系 ->
+  没有直系手下 (6 chars <= 7).
+
 ## 0.1.25-zh - blood-suck numbers shown again: the "０" digit template is kept (2026-12-19)
 
 - M0B.BIN@32C / M2B.BIN@32C is not display text but the digit template of the
