@@ -17,9 +17,9 @@ PlayStation 游戏《Vampir: Kyuuketsuki Densetsu》（ヴァンピール ～吸
 
 ## 生成汉化盘
 
-1. 把两个 `.bin` 放到仓库根目录（文件名与上表一致）。
+1. 把两个 `.bin` 放到 `disc/` 目录（文件名与上表一致）。
 2. 解出原盘文件：
-   `python tools/extract_iso.py "Vampir - Kyuuketsuki Densetsu (Japan) (Track 1).bin" work/source/disc`
+   `python tools/extract_iso.py "disc/Vampir - Kyuuketsuki Densetsu (Japan) (Track 1).bin" work/source/disc`
 3. 构建：
 
    ```
