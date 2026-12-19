@@ -1,0 +1,188 @@
+[
+ {
+  "id": "M2B.BIN@370",
+  "off": 880,
+  "size": 10,
+  "slot": 10,
+  "refs": [
+   [
+    "ptr",
+    2148453136
+   ]
+  ],
+  "idx": 0,
+  "zh": "使用血量",
+  "zh_done": true,
+  "zh_note": "与 M0B@370 同文"
+ },
+ {
+  "id": "M2B.BIN@368",
+  "off": 872,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148453140
+   ]
+  ],
+  "idx": 1,
+  "zh": "力量",
+  "zh_done": true,
+  "zh_note": "与 M0B@368 同文"
+ },
+ {
+  "id": "M2B.BIN@360",
+  "off": 864,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148453144
+   ]
+  ],
+  "idx": 2,
+  "zh": "智力",
+  "zh_done": true,
+  "zh_note": "与 M0B@360 同文"
+ },
+ {
+  "id": "M2B.BIN@358",
+  "off": 856,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148453148
+   ]
+  ],
+  "idx": 3,
+  "zh": "魅力",
+  "zh_done": true,
+  "zh_note": "与 M0B@358 同文"
+ },
+ {
+  "id": "M2B.BIN@34C",
+  "off": 844,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148453152
+   ]
+  ],
+  "idx": 4,
+  "zh": "ＮＤ转化度",
+  "zh_done": true,
+  "zh_note": "与 M0B@34C 同文"
+ },
+ {
+  "id": "M2B.BIN@344",
+  "off": 836,
+  "size": 6,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148453156
+   ]
+  ],
+  "idx": 5,
+  "zh": "道德",
+  "zh_done": true,
+  "zh_note": "与 M0B@344 同文"
+ },
+ {
+  "id": "M2B.BIN@338",
+  "off": 824,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148453160
+   ]
+  ],
+  "idx": 6,
+  "zh": "吸血能力",
+  "zh_done": true,
+  "zh_note": "与 M0B@338 同文"
+ },
+ {
+  "id": "M2B.BIN@330",
+  "off": 816,
+  "size": 6,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148453164
+   ]
+  ],
+  "idx": 7,
+  "zh": "亲密度",
+  "zh_done": true,
+  "zh_note": "与 M0B@330 同文"
+ },
+ {
+  "id": "M2B.BIN@324",
+  "off": 804,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "code",
+    2148421800
+   ]
+  ],
+  "zh": "吸血",
+  "zh_done": true,
+  "zh_note": "与 M0B@324 同文"
+ },
+ {
+  "id": "M2B.BIN@32C",
+  "off": 812,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "code",
+    2148424984
+   ],
+   [
+    "code",
+    2148425352
+   ],
+   [
+    "code",
+    2148425716
+   ],
+   [
+    "code",
+    2148426080
+   ],
+   [
+    "code",
+    2148426448
+   ],
+   [
+    "code",
+    2148426816
+   ],
+   [
+    "code",
+    2148427180
+   ],
+   [
+    "code",
+    2148427544
+   ]
+  ],
+  "zh": "０",
+  "zh_done": true,
+  "zh_note": "数字模板（与 M0B@32C 一致，必须保留全角０，不能清空）"
+ }
+]

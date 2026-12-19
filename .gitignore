@@ -1,0 +1,23 @@
+# 用户自己的原盘与存档（版权数据 / 本地文件，不入库）
+/*.bin
+/*.cue
+/*.iso
+/*.chd
+*.sav
+*.mcd
+*.mcs
+
+# 从原盘解出的文件（tools/extract_iso.py）
+work/source/
+
+# 构建产物
+work/output/
+
+# 模拟器 / 本地调试
+work/emulator/
+work/dbg/
+work/shots/
+
+# python
+__pycache__/
+*.pyc

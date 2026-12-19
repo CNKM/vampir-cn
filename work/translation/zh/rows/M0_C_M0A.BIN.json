@@ -1,0 +1,1694 @@
+[
+ {
+  "id": "M0A.BIN@85C",
+  "off": 2140,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148370436
+   ]
+  ],
+  "idx": 0,
+  "zh": "决战在……夜晚。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@83C",
+  "off": 2108,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370440
+   ]
+  ],
+  "idx": 1,
+  "zh": "真期待日落……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@81C",
+  "off": 2076,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370444
+   ]
+  ],
+  "idx": 2,
+  "zh": "哼，蠢货。就凭你的力量",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@7F4",
+  "off": 2036,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148370448
+   ]
+  ],
+  "idx": 3,
+  "zh": "也配和我比吗？",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@7CC",
+  "off": 1996,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148370452
+   ]
+  ],
+  "idx": 4,
+  "note": "Seward monologue (attends Daedalus, writes to Van Helsing). Rows 7CC/7A0/780 are one page.",
+  "zh": "为了给地主代达罗斯先生看病，",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@7A0",
+  "off": 1952,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148370456
+   ]
+  ],
+  "idx": 5,
+  "zh": "我来到这梅多基亚，可是……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@780",
+  "off": 1920,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370460
+   ]
+  ],
+  "idx": 6,
+  "zh": "出现了一个严重的问题。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@758",
+  "off": 1880,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148370464
+   ]
+  ],
+  "idx": 7,
+  "zh": "专利代理人乔纳森·哈克先生",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@744",
+  "off": 1860,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148370468
+   ]
+  ],
+  "idx": 8,
+  "zh": "的请求……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@72C",
+  "off": 1836,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148370472
+   ]
+  ],
+  "idx": 9,
+  "zh": "这村里的吸血鬼，",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@714",
+  "off": 1812,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148370476
+   ]
+  ],
+  "idx": 10,
+  "zh": "就由我来猎杀。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@6F0",
+  "off": 1776,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370480
+   ]
+  ],
+  "idx": 11,
+  "zh": "看来这村里已经有",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@6D4",
+  "off": 1748,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148370484
+   ]
+  ],
+  "idx": 12,
+  "zh": "人被吸血鬼袭击了……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@6B4",
+  "off": 1716,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370488
+   ]
+  ],
+  "idx": 13,
+  "zh": "医学上不能说是病，",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@698",
+  "off": 1688,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148370492
+   ]
+  ],
+  "idx": 14,
+  "zh": "但失血，头部",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@67C",
+  "off": 1660,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148370496
+   ]
+  ],
+  "idx": 15,
+  "zh": "有伤口……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@658",
+  "off": 1624,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370500
+   ]
+  ],
+  "idx": 16,
+  "zh": "这无疑是吸血鬼所为。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@638",
+  "off": 1592,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370504
+   ]
+  ],
+  "idx": 17,
+  "zh": "白天我走访村民家，",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@614",
+  "off": 1556,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370508
+   ]
+  ],
+  "idx": 18,
+  "zh": "在吸血鬼可能出现的地方",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@5F4",
+  "off": 1524,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370512
+   ]
+  ],
+  "idx": 19,
+  "zh": "放置祭坛……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@5CC",
+  "off": 1484,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148370516
+   ]
+  ],
+  "idx": 20,
+  "zh": "这个祭坛有净化变成",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@5AC",
+  "off": 1452,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370520
+   ]
+  ],
+  "idx": 21,
+  "zh": "吸血鬼的人的力量。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@580",
+  "off": 1408,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148370524
+   ]
+  ],
+  "idx": 22,
+  "zh": "敌人吸血鬼比想象中难对付。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@55C",
+  "off": 1372,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370528
+   ]
+  ],
+  "idx": 23,
+  "zh": "既是大学教授又是同行医生",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@540",
+  "off": 1344,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148370532
+   ]
+  ],
+  "idx": 24,
+  "zh": "方·海辛教授，",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@520",
+  "off": 1312,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370536
+   ]
+  ],
+  "idx": 25,
+  "note": "Subject/object restored (I / him).",
+  "zh": "我写信请求支持……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@4F4",
+  "off": 1268,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148370540
+   ]
+  ],
+  "idx": 26,
+  "zh": "信应该快送到教授手里了吧。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@4E4",
+  "off": 1252,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148370544
+   ]
+  ],
+  "idx": 27,
+  "note": "Harker. Vampire referred to as 'it' (gender not stated by Harker).",
+  "zh": "吸血鬼……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@4C4",
+  "off": 1220,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370548
+   ]
+  ],
+  "idx": 28,
+  "zh": "是我把它唤醒的！",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@49C",
+  "off": 1180,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148370552
+   ]
+  ],
+  "idx": 29,
+  "note": "Shared: also printed before 47C + F8 in a second Harker page.",
+  "zh": "现在我受这村教会的照顾。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@47C",
+  "off": 1148,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370556
+   ]
+  ],
+  "idx": 30,
+  "note": "Shared line: followed by #460 in one page and by #F8 in another; both continuations start with 'and take responsibility'.",
+  "zh": "我要成为吸血鬼猎人，",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@460",
+  "off": 1120,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148370560
+   ]
+  ],
+  "idx": 31,
+  "zh": "为此负责！",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@448",
+  "off": 1096,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148370564
+   ]
+  ],
+  "idx": 32,
+  "zh": "我向出名的医生，",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@420",
+  "off": 1056,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148370568
+   ]
+  ],
+  "idx": 33,
+  "zh": "杰克·苏厄德博士求助了。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@3FC",
+  "off": 1020,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370572
+   ]
+  ],
+  "idx": 34,
+  "zh": "为了猎杀吸血鬼，有他这样",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@3D4",
+  "off": 980,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148370576
+   ]
+  ],
+  "idx": 35,
+  "zh": "可靠的同伴真是太好了。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@3AC",
+  "off": 940,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148370580
+   ]
+  ],
+  "idx": 36,
+  "zh": "白天我把吸血鬼讨厌的",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@38C",
+  "off": 908,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370584
+   ]
+  ],
+  "idx": 37,
+  "zh": "大蒜和冬青这样设置。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@368",
+  "off": 872,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370588
+   ]
+  ],
+  "idx": 38,
+  "zh": "夜里，吸血鬼现出真身时，",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@350",
+  "off": 848,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148370592
+   ]
+  ],
+  "idx": 39,
+  "note": "Shared line: also follows #198 ('Anyone who gets in my way, whoever it is,') per the bytecode.",
+  "zh": "我绝不饶恕……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@324",
+  "off": 804,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148370596
+   ]
+  ],
+  "idx": 40,
+  "zh": "连同那家伙手下的猎怪和飞怪，",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@30C",
+  "off": 780,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148370600
+   ]
+  ],
+  "idx": 41,
+  "zh": "我都用枪打死。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@2E8",
+  "off": 744,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370604
+   ]
+  ],
+  "idx": 42,
+  "zh": "要是没有这事，我现在",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@2C0",
+  "off": 704,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148370608
+   ]
+  ],
+  "idx": 43,
+  "zh": "应该在伦敦订婚了。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@298",
+  "off": 664,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148370612
+   ]
+  ],
+  "idx": 44,
+  "zh": "对方是罗丝小姐，",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@270",
+  "off": 624,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148370616
+   ]
+  ],
+  "idx": 45,
+  "zh": "号称伦敦第一美人的贵族千金……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@24C",
+  "off": 588,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370620
+   ]
+  ],
+  "idx": 46,
+  "zh": "但是……我的命运已经",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@240",
+  "off": 576,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148370624
+   ]
+  ],
+  "idx": 47,
+  "zh": "定了。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@218",
+  "off": 536,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148370628
+   ]
+  ],
+  "idx": 48,
+  "zh": "作为猎人不杀死吸血鬼，",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@1F4",
+  "off": 500,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370632
+   ]
+  ],
+  "idx": 49,
+  "zh": "我就没有安稳的日子……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@1DC",
+  "off": 476,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148370636
+   ]
+  ],
+  "idx": 50,
+  "note": "Player asks the hunter (polite form, no Chris/Duran branch).",
+  "zh": "你的目的到底是？",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@1C0",
+  "off": 448,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148370640
+   ]
+  ],
+  "idx": 51,
+  "zh": "与你无关。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@198",
+  "off": 408,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148370644
+   ]
+  ],
+  "idx": 52,
+  "note": "Bytecode prints #350 'I'll show no mercy...' on the next line, completing this sentence.",
+  "zh": "妨碍我的人，不管是谁，",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@174",
+  "off": 372,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370648
+   ]
+  ],
+  "idx": 53,
+  "zh": "虽然难以置信……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@154",
+  "off": 340,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370652
+   ]
+  ],
+  "idx": 54,
+  "zh": "这村里有吸血鬼。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@130",
+  "off": 304,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370656
+   ]
+  ],
+  "idx": 55,
+  "zh": "而那吸血鬼，是我唤醒的",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@11C",
+  "off": 284,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148370660
+   ]
+  ],
+  "idx": 56,
+  "note": "Row cut moved: object fronted in 130, agent in 11C.",
+  "zh": "……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@F8",
+  "off": 248,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370664
+   ]
+  ],
+  "idx": 57,
+  "note": "Follows shared #47C 'I'll become a vampire hunter' on the previous line.",
+  "zh": "我要承担自己的责任……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@DAC",
+  "off": 3500,
+  "size": 36,
+  "slot": 36,
+  "refs": [
+   [
+    "ptr",
+    2148370668
+   ]
+  ],
+  "idx": 58,
+  "zh": "听说这一带常有诺斯费拉图",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@D90",
+  "off": 3472,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148370672
+   ]
+  ],
+  "idx": 59,
+  "zh": "和丹皮尔出现，",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@D70",
+  "off": 3440,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370676
+   ]
+  ],
+  "idx": 60,
+  "zh": "你听过这样的传闻吗？",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@D60",
+  "off": 3424,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148370680
+   ]
+  ],
+  "idx": 61,
+  "zh": "＜回答＞",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@D50",
+  "off": 3408,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148370684
+   ]
+  ],
+  "idx": 62,
+  "zh": "＜不回答＞",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@D34",
+  "off": 3380,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148370688
+   ]
+  ],
+  "idx": 63,
+  "note": "Christopher (polite) branch.",
+  "zh": "嗯。我听说过。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@D1C",
+  "off": 3356,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148370692
+   ]
+  ],
+  "idx": 64,
+  "note": "Duran branch.",
+  "zh": "啊。我听说过。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@CF8",
+  "off": 3320,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370696
+   ]
+  ],
+  "idx": 65,
+  "zh": "那么，请在地图上指出来。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@CE0",
+  "off": 3296,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148370700
+   ]
+  ],
+  "idx": 66,
+  "zh": "听说就在这一带出现。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@CC8",
+  "off": 3272,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148370704
+   ]
+  ],
+  "idx": 67,
+  "zh": "这样啊，谢谢。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@CBC",
+  "off": 3260,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148370708
+   ]
+  ],
+  "idx": 68,
+  "note": "Christopher branch; printed on the same line as #C9C, hence trailing space.",
+  "zh": "抱歉。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@CB0",
+  "off": 3248,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148370712
+   ]
+  ],
+  "idx": 69,
+  "note": "Duran branch; same line as #C9C, trailing space.",
+  "zh": "抱歉。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@C9C",
+  "off": 3228,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148370716
+   ]
+  ],
+  "idx": 70,
+  "zh": "我忘了。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@C78",
+  "off": 3192,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370720
+   ]
+  ],
+  "idx": 71,
+  "zh": "别说话让人好奇。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@C64",
+  "off": 3172,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148370724
+   ]
+  ],
+  "idx": 72,
+  "note": "Same line as #C54 (Christopher) or #C48 (Duran); trailing space.",
+  "zh": "不，我没听说过",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@C54",
+  "off": 3156,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148370728
+   ]
+  ],
+  "idx": 73,
+  "note": "Christopher branch.",
+  "zh": "这种事呢。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@C48",
+  "off": 3144,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148370732
+   ]
+  ],
+  "idx": 74,
+  "note": "Duran branch.",
+  "zh": "这类事。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@C34",
+  "off": 3124,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148370736
+   ]
+  ],
+  "idx": 75,
+  "zh": "这样啊，失礼了。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@C10",
+  "off": 3088,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370740
+   ]
+  ],
+  "idx": 76,
+  "note": "Player tells a rumor; next line is #BFC + #BF0/#BE4.",
+  "zh": "最近一到夜里，诺斯费拉图",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@BFC",
+  "off": 3068,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148370744
+   ]
+  ],
+  "idx": 77,
+  "note": "Same line as #BF0 (Christopher) or #BE4 (Duran); trailing space.",
+  "zh": "和丹皮尔会出现，",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@BF0",
+  "off": 3056,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148370748
+   ]
+  ],
+  "idx": 78,
+  "zh": "我听说。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@BE4",
+  "off": 3044,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148370752
+   ]
+  ],
+  "idx": 79,
+  "zh": "听说。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@BC4",
+  "off": 3012,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370756
+   ]
+  ],
+  "idx": 80,
+  "note": "Player continues the rumor (#C10/#BFC/#BF0|#BE4, slice 000); 'this area' = the spot chosen on the map. Subject 'they' (Nosferatu and Dhampir) restored.",
+  "zh": "而且这一带也常有……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@BB8",
+  "off": 3000,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148370760
+   ]
+  ],
+  "idx": 81,
+  "note": "Player backs out (likely after cancelling the map). Assumed to print on the same line as #B98/#B7C, hence trailing space.",
+  "zh": "不，啊，",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@B98",
+  "off": 2968,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370764
+   ]
+  ],
+  "idx": 82,
+  "note": "Christopher (polite) branch.",
+  "zh": "对不起。没什么。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@B7C",
+  "off": 2940,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148370768
+   ]
+  ],
+  "idx": 83,
+  "note": "Duran branch.",
+  "zh": "没什么。忘了吧。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@B58",
+  "off": 2904,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370772
+   ]
+  ],
+  "idx": 84,
+  "zh": "没事别来搭话！",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@B44",
+  "off": 2884,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148370776
+   ]
+  ],
+  "idx": 85,
+  "note": "Disbelief reply, followed by #B30 (same line assumed: trailing space).",
+  "zh": "真的……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@B30",
+  "off": 2864,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148370780
+   ]
+  ],
+  "idx": 86,
+  "zh": "真不敢相信。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@B00",
+  "off": 2816,
+  "size": 46,
+  "slot": 47,
+  "refs": [
+   [
+    "ptr",
+    2148370784
+   ]
+  ],
+  "idx": 87,
+  "zh": "这样。那晚上还是别外出了。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@ADC",
+  "off": 2780,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370788
+   ]
+  ],
+  "idx": 88,
+  "zh": "为什么总说同样的话？",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@ABC",
+  "off": 2748,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370792
+   ]
+  ],
+  "idx": 89,
+  "zh": "那么担心我吗？",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@A98",
+  "off": 2712,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370796
+   ]
+  ],
+  "idx": 90,
+  "zh": "和刚才说的不一样哦。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@A70",
+  "off": 2672,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148370800
+   ]
+  ],
+  "idx": 91,
+  "zh": "两边都不敢信了。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@A4C",
+  "off": 2636,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370804
+   ]
+  ],
+  "idx": 92,
+  "note": "Male listener set (#A38-#970).",
+  "zh": "没事别来搭话！",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@A38",
+  "off": 2616,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148370808
+   ]
+  ],
+  "idx": 93,
+  "note": "Followed by #A24 (same line assumed: trailing space).",
+  "zh": "真的吗……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@A24",
+  "off": 2596,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148370812
+   ]
+  ],
+  "idx": 94,
+  "zh": "难以相信啊。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@9FC",
+  "off": 2556,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148370816
+   ]
+  ],
+  "idx": 95,
+  "zh": "是吗。那晚上就少出门吧。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@9E0",
+  "off": 2528,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148370820
+   ]
+  ],
+  "idx": 96,
+  "zh": "那话刚才也听过了。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@9B8",
+  "off": 2488,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148370824
+   ]
+  ],
+  "idx": 97,
+  "zh": "为什么总说同样的话？",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@994",
+  "off": 2452,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370828
+   ]
+  ],
+  "idx": 98,
+  "zh": "和刚才说的不一样啊。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@970",
+  "off": 2416,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148370832
+   ]
+  ],
+  "idx": 99,
+  "zh": "该信哪个好呢……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@968",
+  "off": 2408,
+  "size": 6,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148370836
+   ]
+  ],
+  "idx": 100,
+  "zh": "……",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@940",
+  "off": 2368,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148370840
+   ]
+  ],
+  "idx": 101,
+  "zh": "让我信这话也太勉强了。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@928",
+  "off": 2344,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148370844
+   ]
+  ],
+  "idx": 102,
+  "zh": "我会参考的。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@918",
+  "off": 2328,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148370848
+   ]
+  ],
+  "idx": 103,
+  "zh": "真缠人啊。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@8F8",
+  "off": 2296,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370852
+   ]
+  ],
+  "idx": 104,
+  "zh": "听一次就够了。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@8EC",
+  "off": 2284,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148370856
+   ]
+  ],
+  "idx": 105,
+  "zh": "真缠人。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@8D0",
+  "off": 2256,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148370860
+   ]
+  ],
+  "idx": 106,
+  "zh": "玩弄人也要有个度。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@8B0",
+  "off": 2224,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370864
+   ]
+  ],
+  "idx": 107,
+  "note": "Sentence continues in #890.",
+  "zh": "把那种传闻告诉我，",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@890",
+  "off": 2192,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370868
+   ]
+  ],
+  "idx": 108,
+  "zh": "到底有什么意义！",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@870",
+  "off": 2160,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148370872
+   ]
+  ],
+  "idx": 109,
+  "zh": "谢谢。我会记着的。",
+  "zh_done": true
+ },
+ {
+  "id": "M0A.BIN@4",
+  "off": 4,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "code",
+    2148321812
+   ]
+  ],
+  "note": "UI prompt on the map (no period, like a menu prompt).",
+  "zh": "请指定地点",
+  "zh_done": true
+ }
+]

@@ -1,0 +1,1481 @@
+[
+ {
+  "id": "EP1.BIN@AA8",
+  "off": 2728,
+  "size": 36,
+  "slot": 36,
+  "refs": [
+   [
+    "ptr",
+    2148364072
+   ]
+  ],
+  "idx": 0,
+  "note": "Christopher (scene 1, Christopher-scenario ending).",
+  "zh": "我不会让你活着走上伦敦……",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@A84",
+  "off": 2692,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148364076
+   ]
+  ],
+  "idx": 1,
+  "zh": "我要就此了结……！",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@A74",
+  "off": 2676,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148364080
+   ]
+  ],
+  "idx": 2,
+  "note": "Duran; followed by @A68 on the same line (as EP0 'Whelp' + '...').",
+  "zh": "哼，毛头小子",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@A68",
+  "off": 2664,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148364084
+   ]
+  ],
+  "idx": 3,
+  "zh": "……",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@A40",
+  "off": 2624,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148364088
+   ]
+  ],
+  "idx": 4,
+  "note": "240 px, exactly one line.",
+  "zh": "在我玩弄那些愚蠢的人类期间",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@A24",
+  "off": 2596,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148364092
+   ]
+  ],
+  "idx": 5,
+  "zh": "带着我棺材的船，",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@A00",
+  "off": 2560,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148364096
+   ]
+  ],
+  "idx": 6,
+  "zh": "好像已经到达目的地伦敦了。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@9D8",
+  "off": 2520,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148364100
+   ]
+  ],
+  "idx": 7,
+  "zh": "我不同意任何人妨碍我。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@9AC",
+  "off": 2476,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148364104
+   ]
+  ],
+  "idx": 8,
+  "zh": "碍眼的吸血鬼猎人们，",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@998",
+  "off": 2456,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148364108
+   ]
+  ],
+  "idx": 9,
+  "zh": "还有你也是。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@988",
+  "off": 2440,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148364112
+   ]
+  ],
+  "idx": 10,
+  "note": "Christopher.",
+  "zh": "……",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@974",
+  "off": 2420,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148364116
+   ]
+  ],
+  "idx": 11,
+  "note": "Sistina; preceded by the player-name opcode: '{PLAYER_NAME}, my lord, shall we go after him?' (same as EP0@774).",
+  "zh": "大人，要追吗？",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@95C",
+  "off": 2396,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148364120
+   ]
+  ],
+  "idx": 12,
+  "note": "Christopher.",
+  "zh": "我马上去安排船。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@938",
+  "off": 2360,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148364124
+   ]
+  ],
+  "idx": 13,
+  "zh": "希斯蒂娜，找拉加什",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@928",
+  "off": 2344,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148364128
+   ]
+  ],
+  "idx": 14,
+  "zh": "拜托……！",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@908",
+  "off": 2312,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148364132
+   ]
+  ],
+  "idx": 15,
+  "note": "Scene 2 (Duran-scenario ending): Duran to the defeated opponent (Christopher?).",
+  "zh": "和你的游戏到此为止了。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@8E4",
+  "off": 2276,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148364136
+   ]
+  ],
+  "idx": 16,
+  "zh": "……从我眼前消失吧！",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@8D0",
+  "off": 2256,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148364140
+   ]
+  ],
+  "idx": 17,
+  "note": "Servant (unidentified, as EP0@39C); preceded by the player-name opcode: '{PLAYER_NAME}, my lord, please hurry.'",
+  "zh": "大人，请快点。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@8B0",
+  "off": 2224,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148364144
+   ]
+  ],
+  "idx": 18,
+  "zh": "船好像马上就要出港了。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@898",
+  "off": 2200,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148364148
+   ]
+  ],
+  "idx": 19,
+  "note": "Duran; same wording as EP0@364.",
+  "zh": "知道了，马上就去。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@880",
+  "off": 2176,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148364152
+   ]
+  ],
+  "idx": 20,
+  "zh": "你先去船上等着。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@85C",
+  "off": 2140,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148364156
+   ]
+  ],
+  "idx": 21,
+  "zh": "看来你又捡回一条命啊。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@83C",
+  "off": 2108,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148364160
+   ]
+  ],
+  "idx": 22,
+  "zh": "以此为戒，别再出现在",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@81C",
+  "off": 2076,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148364164
+   ]
+  ],
+  "idx": 23,
+  "zh": "我面前了……。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@7F8",
+  "off": 2040,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148364168
+   ]
+  ],
+  "idx": 24,
+  "zh": "最近动物死得很古怪。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@7D8",
+  "off": 2008,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148364172
+   ]
+  ],
+  "idx": 25,
+  "zh": "是失血倒下死掉的。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@7B4",
+  "off": 1972,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148364176
+   ]
+  ],
+  "idx": 26,
+  "zh": "还有，生下来的小孩，",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@794",
+  "off": 1940,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148364180
+   ]
+  ],
+  "idx": 27,
+  "zh": "个个都是怪样子。马上就死。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@770",
+  "off": 1904,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148364184
+   ]
+  ],
+  "idx": 28,
+  "zh": "我觉得森林里小动物少得奇怪，",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@754",
+  "off": 1876,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148364188
+   ]
+  ],
+  "idx": 29,
+  "zh": "结果在领主的宅邸后面",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@72C",
+  "off": 1836,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148364192
+   ]
+  ],
+  "idx": 30,
+  "zh": "死掉的动物像山一样多。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@708",
+  "off": 1800,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148364196
+   ]
+  ],
+  "idx": 31,
+  "zh": "现在领主大人交战不在家……。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@6E0",
+  "off": 1760,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148364200
+   ]
+  ],
+  "idx": 32,
+  "zh": "这肯定都是那个外来妻子干的",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@6D0",
+  "off": 1744,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148364204
+   ]
+  ],
+  "idx": 33,
+  "zh": "没错……。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@6AC",
+  "off": 1708,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148364208
+   ]
+  ],
+  "idx": 34,
+  "zh": "那个妻子来了以后，怪事",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@698",
+  "off": 1688,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148364212
+   ]
+  ],
+  "idx": 35,
+  "zh": "接连不断……。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@67C",
+  "off": 1660,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148364216
+   ]
+  ],
+  "idx": 36,
+  "zh": "那女人肯定是魔女！",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@65C",
+  "off": 1628,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148364220
+   ]
+  ],
+  "idx": 37,
+  "zh": "把她烧死，处死！",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@64C",
+  "off": 1612,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148364224
+   ]
+  ],
+  "idx": 38,
+  "note": "The lord (name inserted later via opcode; Duran in context) returning.",
+  "zh": "！！！！！！",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@62C",
+  "off": 1580,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148364228
+   ]
+  ],
+  "idx": 39,
+  "zh": "这究竟是怎么回事！",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@610",
+  "off": 1552,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148364232
+   ]
+  ],
+  "idx": 40,
+  "zh": "到底发生了什么！",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@608",
+  "off": 1544,
+  "size": 6,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148364236
+   ]
+  ],
+  "idx": 41,
+  "note": "Servant; followed on the same line by the player-name opcode and @5F8.",
+  "zh": "……",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@5F8",
+  "off": 1528,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148364240
+   ]
+  ],
+  "idx": 42,
+  "note": "Line reads '...{PLAYER_NAME}, my lord, while you were away,'.",
+  "zh": "大人不在时，",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@5D0",
+  "off": 1488,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148364244
+   ]
+  ],
+  "idx": 43,
+  "zh": "村里的人把罗维娜大人当成魔女",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@5A4",
+  "off": 1444,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148364248
+   ]
+  ],
+  "idx": 44,
+  "zh": "抓起来，带出城去了。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@578",
+  "off": 1400,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148364252
+   ]
+  ],
+  "idx": 45,
+  "zh": "我发现的时候已经……",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@55C",
+  "off": 1372,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148364256
+   ]
+  ],
+  "idx": 46,
+  "zh": "只能这样把遗体运回来",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@534",
+  "off": 1332,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148364260
+   ]
+  ],
+  "idx": 47,
+  "zh": "了。非常抱歉。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@528",
+  "off": 1320,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148364264
+   ]
+  ],
+  "idx": 48,
+  "note": "The lord; printed on its own line.",
+  "zh": "都怪我",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@500",
+  "off": 1280,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148364268
+   ]
+  ],
+  "idx": 49,
+  "note": "Trailing 、 dropped.",
+  "zh": "没给你永远的生命……",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@4F0",
+  "off": 1264,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148364272
+   ]
+  ],
+  "idx": 50,
+  "zh": "罗维娜！",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@4C4",
+  "off": 1220,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148364276
+   ]
+  ],
+  "idx": 51,
+  "zh": "要是现在还能赶上，我就把所有的血",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@4AC",
+  "off": 1196,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148364280
+   ]
+  ],
+  "idx": 52,
+  "zh": "都给你……",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@484",
+  "off": 1156,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148364284
+   ]
+  ],
+  "idx": 53,
+  "zh": "……那样你就能活过来的话……",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@464",
+  "off": 1124,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148364288
+   ]
+  ],
+  "idx": 54,
+  "note": "Servant (unidentified). Subject (Rowena) restored as 'She'.",
+  "zh": "也许会苏醒过来。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@444",
+  "off": 1092,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148364292
+   ]
+  ],
+  "idx": 55,
+  "zh": "虽然大概只有一下……。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@434",
+  "off": 1076,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148364296
+   ]
+  ],
+  "idx": 56,
+  "note": "Rowena (wife) to her husband; trailing space: followed by the player-name opcode and @428 on the same line.",
+  "zh": "啊啊，亲爱的。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@428",
+  "off": 1064,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148364300
+   ]
+  ],
+  "idx": 57,
+  "zh": "大人……",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@418",
+  "off": 1048,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148364304
+   ]
+  ],
+  "idx": 58,
+  "zh": "太好了……",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@3F4",
+  "off": 1012,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148364308
+   ]
+  ],
+  "idx": 59,
+  "zh": "能这样再次见到您。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@3E0",
+  "off": 992,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148364312
+   ]
+  ],
+  "idx": 60,
+  "zh": "罗维娜……",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@3B4",
+  "off": 948,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148364316
+   ]
+  ],
+  "idx": 61,
+  "zh": "身为人类的我会死去，但你是",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@388",
+  "off": 904,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148364320
+   ]
+  ],
+  "idx": 62,
+  "zh": "永远活下去的吸血鬼吧？",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@360",
+  "off": 864,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148364324
+   ]
+  ],
+  "idx": 63,
+  "zh": "那么，我会再次转生，",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@340",
+  "off": 832,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148364328
+   ]
+  ],
+  "idx": 64,
+  "zh": "一定会再次与你相遇。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@314",
+  "off": 788,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148364332
+   ]
+  ],
+  "idx": 65,
+  "zh": "伦敦有一个大树，记得吗？",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@2E8",
+  "off": 744,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148364336
+   ]
+  ],
+  "idx": 66,
+  "zh": "我和您相遇，就是在那个大树下",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@2BC",
+  "off": 700,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148364340
+   ]
+  ],
+  "idx": 67,
+  "zh": "。……那个树是生命之树……。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@294",
+  "off": 660,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148364344
+   ]
+  ],
+  "idx": 68,
+  "zh": "我一定能再次转生的。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@270",
+  "off": 624,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148364348
+   ]
+  ],
+  "idx": 69,
+  "zh": "所以求你，不要悲伤……",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@258",
+  "off": 600,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148364352
+   ]
+  ],
+  "idx": 70,
+  "zh": "都怪我犹豫着",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@23C",
+  "off": 572,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148364356
+   ]
+  ],
+  "idx": 71,
+  "zh": "没有吸人血，",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@228",
+  "off": 552,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148364360
+   ]
+  ],
+  "idx": 72,
+  "zh": "才变成这样……",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@214",
+  "off": 532,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148364364
+   ]
+  ],
+  "idx": 73,
+  "zh": "饶不了，饶不了！",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@1FC",
+  "off": 508,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148364368
+   ]
+  ],
+  "idx": 74,
+  "zh": "愚蠢的人类们！！！",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@1EC",
+  "off": 492,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148364372
+   ]
+  ],
+  "idx": 75,
+  "note": "Servant; trailing space: followed by the player-name opcode and @1E8 on the same line.",
+  "zh": "求求您，",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@1E8",
+  "off": 488,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148364376
+   ]
+  ],
+  "idx": 76,
+  "note": "Line reads 'I beg you, {PLAYER_NAME}, my lord,'.",
+  "zh": "您",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@1CC",
+  "off": 460,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148364380
+   ]
+  ],
+  "idx": 77,
+  "zh": "请清醒过来吧。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@1A0",
+  "off": 416,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148364384
+   ]
+  ],
+  "idx": 78,
+  "note": "Trailing space: followed by the player-name opcode and @194 on the same line; 2 box lines.",
+  "zh": "连吸人血都犹豫，如此温柔的",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@194",
+  "off": 404,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148364388
+   ]
+  ],
+  "idx": 79,
+  "note": "Line reads '...human blood, {PLAYER_NAME}, my lord...'.",
+  "zh": "大人……",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@16C",
+  "off": 364,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148364392
+   ]
+  ],
+  "idx": 80,
+  "note": "Speaker inferred as Ragash (same speaker code as @2C; uses all his Critical Vitality in @B8). 'him' = the lord {PLAYER_NAME} (Rowena's husband). Followed by a newline and a button wait.",
+  "zh": "他因过度悲伤而失去了自我。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@160",
+  "off": 352,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148364396
+   ]
+  ],
+  "idx": 81,
+  "zh": "这样下去",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@158",
+  "off": 344,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148364400
+   ]
+  ],
+  "idx": 82,
+  "zh": "大人",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@12C",
+  "off": 300,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148364404
+   ]
+  ],
+  "idx": 83,
+  "zh": "无法阻止他，若他放出全部力量",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@100",
+  "off": 256,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148364408
+   ]
+  ],
+  "idx": 84,
+  "zh": "连艾森城都会倒下。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@FC",
+  "off": 252,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148364412
+   ]
+  ],
+  "idx": 85,
+  "note": "Printed three times with pauses -> '...' (same as EP0@8FC).",
+  "zh": "。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@EC",
+  "off": 236,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148364416
+   ]
+  ],
+  "idx": 86,
+  "zh": "没办法。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@D8",
+  "off": 216,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148364420
+   ]
+  ],
+  "idx": 87,
+  "zh": "把大人封印在塔里。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@B8",
+  "off": 184,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148364424
+   ]
+  ],
+  "idx": 88,
+  "zh": "用尽我全部的临界体力。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@A0",
+  "off": 160,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148364428
+   ]
+  ],
+  "idx": 89,
+  "zh": "其他人也来帮忙。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@90",
+  "off": 144,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148364432
+   ]
+  ],
+  "idx": 90,
+  "zh": "让大人入睡，",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@6C",
+  "off": 108,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148364436
+   ]
+  ],
+  "idx": 91,
+  "note": "'the tower of Eisen' as in OPN.",
+  "zh": "在村子边艾森之塔的内部",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@60",
+  "off": 96,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148364440
+   ]
+  ],
+  "idx": 92,
+  "zh": "封印。",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@5C",
+  "off": 92,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148364444
+   ]
+  ],
+  "idx": 93,
+  "note": "Lone ！ (startled reaction, then a pause) rendered 'Ah!'.",
+  "zh": "！",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@38",
+  "off": 56,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148364448
+   ]
+  ],
+  "idx": 94,
+  "zh": "棺材里传出小孩的叫声！",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@2C",
+  "off": 44,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148364452
+   ]
+  ],
+  "idx": 95,
+  "zh": "不会吧！",
+  "zh_done": true
+ },
+ {
+  "id": "EP1.BIN@4",
+  "off": 4,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148364456
+   ]
+  ],
+  "idx": 96,
+  "zh": "罗维娜大人明明已经去世了……",
+  "zh_done": true
+ }
+]

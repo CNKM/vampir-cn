@@ -1,0 +1,881 @@
+[
+ {
+  "id": "PR0.BIN@718",
+  "off": 1816,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148331120
+   ]
+  ],
+  "idx": 0,
+  "note": "Christopher (speaker byte 12 = player). Script: 718+710+70C on one line, then wait.",
+  "zh": "这里就是梅多基亚的房子吗",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@710",
+  "off": 1808,
+  "size": 6,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148331124
+   ]
+  ],
+  "idx": 1,
+  "zh": "……",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@70C",
+  "off": 1804,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148331128
+   ]
+  ],
+  "idx": 2,
+  "note": "Gives '....' (ellipsis + period), same as the OPN '...' + '.' precedent.",
+  "zh": "。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@6EC",
+  "off": 1772,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148331132
+   ]
+  ],
+  "idx": 3,
+  "zh": "虽然听说很旧，",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@6C4",
+  "off": 1732,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148331136
+   ]
+  ],
+  "idx": 4,
+  "zh": "没想到破成这样。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@698",
+  "off": 1688,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148331140
+   ]
+  ],
+  "idx": 5,
+  "note": "Rusalie (speaker byte 11) from here to @16C, except @3EC/@3C4 and Sistina's @360-@2C4.",
+  "zh": "这是艾森一族带人类",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@67C",
+  "off": 1660,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148331144
+   ]
+  ],
+  "idx": 6,
+  "zh": "去城堡时用的房子。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@660",
+  "off": 1632,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148331148
+   ]
+  ],
+  "idx": 7,
+  "zh": "就把这里当据点吧。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@638",
+  "off": 1592,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148331152
+   ]
+  ],
+  "idx": 8,
+  "zh": "白天，很难从外表判断",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@618",
+  "off": 1560,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148331156
+   ]
+  ],
+  "idx": 9,
+  "zh": "我们是血族。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@5EC",
+  "off": 1516,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148331160
+   ]
+  ],
+  "idx": 10,
+  "zh": "所以，白天可以像人类",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@5E0",
+  "off": 1504,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148331164
+   ]
+  ],
+  "idx": 11,
+  "zh": "一样行动。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@5B4",
+  "off": 1460,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148331168
+   ]
+  ],
+  "idx": 12,
+  "zh": "和各式各样的人交谈，",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@590",
+  "off": 1424,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148331172
+   ]
+  ],
+  "idx": 13,
+  "zh": "了解村民们的生活吧。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@564",
+  "off": 1380,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148331176
+   ]
+  ],
+  "idx": 14,
+  "zh": "从生活和工作能看出",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@53C",
+  "off": 1340,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148331180
+   ]
+  ],
+  "idx": 15,
+  "zh": "他是否强健、是否有人望。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@510",
+  "off": 1296,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148331184
+   ]
+  ],
+  "idx": 16,
+  "zh": "和村民搞好关系，对我们",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@4FC",
+  "off": 1276,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148331188
+   ]
+  ],
+  "idx": 17,
+  "zh": "吸血效果也会变。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@4D4",
+  "off": 1236,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148331192
+   ]
+  ],
+  "idx": 18,
+  "zh": "夜里吸血时，效果取决于",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@4A8",
+  "off": 1192,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148331196
+   ]
+  ],
+  "idx": 19,
+  "note": "No newline between @4A8 and @480 in the script: both print on this line and wrap; measured as 3 lines in total.",
+  "zh": "对方和我们多亲密。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@480",
+  "off": 1152,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148331200
+   ]
+  ],
+  "idx": 20,
+  "note": "Leading space: printed right after @4A8 on the same line (no newline opcode).",
+  "zh": "越亲密，吸血效果越好。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@474",
+  "off": 1140,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148331204
+   ]
+  ],
+  "idx": 21,
+  "note": "Script prints the partner name (opcode 19 = Duran) before this row: '{PARTNER_NAME}...'. Trailing 、 dropped because the box is cleared before the next sentence.",
+  "zh": "……",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@448",
+  "off": 1096,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148331208
+   ]
+  ],
+  "idx": 22,
+  "zh": "你必须打倒的血族，",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@41C",
+  "off": 1052,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148331212
+   ]
+  ],
+  "idx": 23,
+  "zh": "被封印在塔里很久了，",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@3F4",
+  "off": 1012,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148331216
+   ]
+  ],
+  "idx": 24,
+  "note": "'he' = Duran (named in @474 message; male per glossary).",
+  "zh": "起初白天行动应该不太自由。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@3EC",
+  "off": 1004,
+  "size": 6,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148331220
+   ]
+  ],
+  "idx": 25,
+  "note": "Christopher; partner-name opcode (Duran) precedes: '{PARTNER_NAME}, huh.'",
+  "zh": "，啊。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@3C4",
+  "off": 964,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148331224
+   ]
+  ],
+  "idx": 26,
+  "zh": "会是怎样的血族呢……",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@398",
+  "off": 920,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148331228
+   ]
+  ],
+  "idx": 27,
+  "zh": "……最后，介绍你的新搭档",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@388",
+  "off": 904,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148331232
+   ]
+  ],
+  "idx": 28,
+  "zh": "给你。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@370",
+  "off": 880,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148331236
+   ]
+  ],
+  "idx": 29,
+  "zh": "过来，希斯蒂娜。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@360",
+  "off": 864,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148331240
+   ]
+  ],
+  "idx": 30,
+  "zh": "初次见面，",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@358",
+  "off": 856,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148331244
+   ]
+  ],
+  "idx": 31,
+  "zh": "大人",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@330",
+  "off": 816,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148331248
+   ]
+  ],
+  "idx": 32,
+  "zh": "拉加什大人命我侍奉您，",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@314",
+  "off": 788,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148331252
+   ]
+  ],
+  "idx": 33,
+  "zh": "我叫希斯蒂娜。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@2EC",
+  "off": 748,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148331256
+   ]
+  ],
+  "idx": 34,
+  "zh": "我主要负责夜间的情报收集，",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@2DC",
+  "off": 732,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148331260
+   ]
+  ],
+  "idx": 35,
+  "zh": "请多指教。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@2C4",
+  "off": 708,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148331264
+   ]
+  ],
+  "idx": 36,
+  "zh": "今后请多关照。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@29C",
+  "off": 668,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148331268
+   ]
+  ],
+  "idx": 37,
+  "zh": "希斯蒂娜会随时报告",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@270",
+  "off": 624,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148331272
+   ]
+  ],
+  "idx": 38,
+  "zh": "你夜间召唤的使魔",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@25C",
+  "off": 604,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148331276
+   ]
+  ],
+  "idx": 39,
+  "zh": "和仆人的情报。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@234",
+  "off": 564,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148331280
+   ]
+  ],
+  "idx": 40,
+  "zh": "和临时召唤的使魔不同，",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@208",
+  "off": 520,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148331284
+   ]
+  ],
+  "idx": 41,
+  "note": "'she' = Sistina (female per glossary).",
+  "zh": "她是在艾森和我们一起长大的",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@1E8",
+  "off": 488,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148331288
+   ]
+  ],
+  "idx": 42,
+  "zh": "出色使魔，一定帮得上你。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@1C0",
+  "off": 448,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148331292
+   ]
+  ],
+  "idx": 43,
+  "zh": "我也会在这房子",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@1B4",
+  "off": 436,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148331296
+   ]
+  ],
+  "idx": 44,
+  "zh": "待一阵子。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@190",
+  "off": 400,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148331300
+   ]
+  ],
+  "idx": 45,
+  "zh": "关于你接下来该做的事，",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@16C",
+  "off": 364,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148331304
+   ]
+  ],
+  "idx": 46,
+  "zh": "我能给你各种建议。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@14C",
+  "off": 332,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148331308
+   ]
+  ],
+  "idx": 47,
+  "zh": "我召来一个叫乔纳森的",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@128",
+  "off": 296,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148331312
+   ]
+  ],
+  "idx": 48,
+  "zh": "专利代理人，终于解开了封印。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@104",
+  "off": 260,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148331316
+   ]
+  ],
+  "idx": 49,
+  "zh": "据那家伙说，西方的",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@E8",
+  "off": 232,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148331320
+   ]
+  ],
+  "idx": 50,
+  "zh": "大英帝国的伦敦如今，",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@C4",
+  "off": 196,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148331324
+   ]
+  ],
+  "idx": 51,
+  "zh": "正处在世界富强的顶点。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@A4",
+  "off": 164,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148331328
+   ]
+  ],
+  "idx": 52,
+  "zh": "好不容易买了宅邸。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@8C",
+  "off": 140,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148331332
+   ]
+  ],
+  "idx": 53,
+  "zh": "就把那所谓大英帝国",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@68",
+  "off": 104,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148331336
+   ]
+  ],
+  "idx": 54,
+  "zh": "用害怕和混乱装满吧……",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@4C",
+  "off": 76,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148331340
+   ]
+  ],
+  "idx": 55,
+  "zh": "在那之前，先拿附近的",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@2C",
+  "off": 44,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148331344
+   ]
+  ],
+  "idx": 56,
+  "zh": "人类装满血的希望吧。",
+  "zh_done": true
+ },
+ {
+  "id": "PR0.BIN@4",
+  "off": 4,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148331348
+   ]
+  ],
+  "idx": 57,
+  "zh": "为了再次得到强大的力量……",
+  "zh_done": true
+ }
+]

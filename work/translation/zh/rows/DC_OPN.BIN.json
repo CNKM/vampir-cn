@@ -1,0 +1,2972 @@
+[
+ {
+  "id": "OPN.BIN@1290",
+  "off": 4752,
+  "size": 36,
+  "slot": 36,
+  "refs": [
+   [
+    "ptr",
+    2148361876
+   ]
+  ],
+  "idx": 0,
+  "zh": "喂，你觉得死到底是怎么回事？",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1268",
+  "off": 4712,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148361880
+   ]
+  ],
+  "idx": 1,
+  "zh": "我马上就要死了这种事，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1250",
+  "off": 4688,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148361884
+   ]
+  ],
+  "idx": 2,
+  "zh": "你能想象吗？",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1238",
+  "off": 4664,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148361888
+   ]
+  ],
+  "idx": 3,
+  "zh": "明明现在这么精神",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1230",
+  "off": 4656,
+  "size": 6,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148361892
+   ]
+  ],
+  "idx": 4,
+  "zh": "……",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1228",
+  "off": 4648,
+  "size": 6,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148361896
+   ]
+  ],
+  "idx": 5,
+  "zh": "好可怕",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@120C",
+  "off": 4620,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148361900
+   ]
+  ],
+  "idx": 6,
+  "zh": "我还不想死啊。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1200",
+  "off": 4608,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148361904
+   ]
+  ],
+  "idx": 7,
+  "zh": "你，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@11D8",
+  "off": 4568,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148361908
+   ]
+  ],
+  "idx": 8,
+  "zh": "你知道「血族」这个词吗？",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@11C4",
+  "off": 4548,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148361912
+   ]
+  ],
+  "idx": 9,
+  "zh": "我是吸血鬼哦",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@11BC",
+  "off": 4540,
+  "size": 6,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148361916
+   ]
+  ],
+  "idx": 10,
+  "zh": "哎呀！",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1190",
+  "off": 4496,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148361920
+   ]
+  ],
+  "idx": 11,
+  "zh": "那么，你就不会死了吧。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1168",
+  "off": 4456,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148361924
+   ]
+  ],
+  "idx": 12,
+  "zh": "你，不觉得我可怕吗？",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1148",
+  "off": 4424,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148361928
+   ]
+  ],
+  "idx": 13,
+  "zh": "因为，你很棒呀。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@112C",
+  "off": 4396,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148361932
+   ]
+  ],
+  "idx": 14,
+  "zh": "那双青眼睛和金色头发……",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1100",
+  "off": 4352,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148361936
+   ]
+  ],
+  "idx": 15,
+  "zh": "喂，我该怎么称呼你呢？",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@10F0",
+  "off": 4336,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148361940
+   ]
+  ],
+  "idx": 16,
+  "note": "Follows name entry (player names Christopher).",
+  "zh": "真好听的名字。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@10E0",
+  "off": 4320,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148361944
+   ]
+  ],
+  "idx": 17,
+  "zh": "你叫什么？",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@10BC",
+  "off": 4284,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148361948
+   ]
+  ],
+  "idx": 18,
+  "zh": "哎呀，我没说过吗……",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@10B8",
+  "off": 4280,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148361952
+   ]
+  ],
+  "idx": 19,
+  "zh": "我",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@10B4",
+  "off": 4276,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148361956
+   ]
+  ],
+  "idx": 20,
+  "zh": "的",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@10B0",
+  "off": 4272,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148361960
+   ]
+  ],
+  "idx": 21,
+  "zh": "名",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@10AC",
+  "off": 4268,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148361964
+   ]
+  ],
+  "idx": 22,
+  "zh": "字",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@10A8",
+  "off": 4264,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148361968
+   ]
+  ],
+  "idx": 23,
+  "zh": "呢",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@10A4",
+  "off": 4260,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148361972
+   ]
+  ],
+  "idx": 24,
+  "zh": "，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@10A0",
+  "off": 4256,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148361976
+   ]
+  ],
+  "idx": 25,
+  "zh": "我",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@109C",
+  "off": 4252,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148361980
+   ]
+  ],
+  "idx": 26,
+  "zh": "叫",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1098",
+  "off": 4248,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148361984
+   ]
+  ],
+  "idx": 27,
+  "zh": "罗",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1094",
+  "off": 4244,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148361988
+   ]
+  ],
+  "idx": 28,
+  "zh": "维",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1090",
+  "off": 4240,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148361992
+   ]
+  ],
+  "idx": 29,
+  "zh": "…",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1084",
+  "off": 4228,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148361996
+   ]
+  ],
+  "idx": 30,
+  "zh": "醒醒。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1068",
+  "off": 4200,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148362000
+   ]
+  ],
+  "idx": 31,
+  "zh": "拉加什大人叫你。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@104C",
+  "off": 4172,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148362004
+   ]
+  ],
+  "idx": 32,
+  "zh": "说是有要事。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1024",
+  "off": 4132,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362008
+   ]
+  ],
+  "idx": 33,
+  "zh": "来，准备好就到城堡大厅来。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1018",
+  "off": 4120,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148362012
+   ]
+  ],
+  "idx": 34,
+  "zh": "真像啊",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1000",
+  "off": 4096,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148362016
+   ]
+  ],
+  "idx": 35,
+  "zh": "和刚才梦里的女孩。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@FD4",
+  "off": 4052,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362020
+   ]
+  ],
+  "idx": 36,
+  "zh": "我刚出生就去世的母亲。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@FB0",
+  "off": 4016,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148362024
+   ]
+  ],
+  "idx": 37,
+  "zh": "所以才会做那样的梦吗",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@FA4",
+  "off": 4004,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148362028
+   ]
+  ],
+  "idx": 38,
+  "note": "Followed by {PLAYER_NAME} then FA0.",
+  "zh": "你来了，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@FA0",
+  "off": 4000,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148362032
+   ]
+  ],
+  "idx": 39,
+  "zh": "。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@F80",
+  "off": 3968,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148362036
+   ]
+  ],
+  "idx": 40,
+  "zh": "今天我有要事跟你说。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@F70",
+  "off": 3952,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148362040
+   ]
+  ],
+  "idx": 41,
+  "zh": "离开这座城堡，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@F50",
+  "off": 3920,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148362044
+   ]
+  ],
+  "idx": 42,
+  "zh": "到人类居住的下界去。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@F40",
+  "off": 3904,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148362048
+   ]
+  ],
+  "idx": 43,
+  "zh": "怎么这么突然？",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@F18",
+  "off": 3864,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362052
+   ]
+  ],
+  "idx": 44,
+  "zh": "艾森的吸血鬼一族向来不让人见",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@EF4",
+  "off": 3828,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148362056
+   ]
+  ],
+  "idx": 45,
+  "zh": "一直悄悄地生活着，可如今",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@EE0",
+  "off": 3808,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148362060
+   ]
+  ],
+  "idx": 46,
+  "zh": "你听好了。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@EC4",
+  "off": 3780,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148362064
+   ]
+  ],
+  "idx": 47,
+  "zh": "那是大约150年前的事了",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@E98",
+  "off": 3736,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362068
+   ]
+  ],
+  "idx": 48,
+  "zh": "在这城堡脚下，梅多基亚村里，我们一族",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@E90",
+  "off": 3728,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148362072
+   ]
+  ],
+  "idx": 49,
+  "note": "Followed by inserted name (Duran, player-2 name) then E80; line 2 = 'our clan fought \"Duran\",'.",
+  "zh": "与「",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@E80",
+  "off": 3712,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148362076
+   ]
+  ],
+  "idx": 50,
+  "zh": "」之名的",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@E5C",
+  "off": 3676,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148362080
+   ]
+  ],
+  "idx": 51,
+  "zh": "一名血族交过战。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@E30",
+  "off": 3632,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362084
+   ]
+  ],
+  "idx": 52,
+  "note": "Each Japanese row is a hand-broken 20-char line, so each English row kept within 240 px.",
+  "zh": "他的心被管制，被罪恶伤害，那强大的力量",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@E08",
+  "off": 3592,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362088
+   ]
+  ],
+  "idx": 53,
+  "zh": "打算将人类和我们一同消失。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@DEC",
+  "off": 3564,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148362092
+   ]
+  ],
+  "idx": 54,
+  "zh": "我们全族合力，好不容易",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@DE0",
+  "off": 3552,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148362096
+   ]
+  ],
+  "idx": 55,
+  "zh": "才止住",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@DC0",
+  "off": 3520,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148362100
+   ]
+  ],
+  "idx": 56,
+  "zh": "成功封印在一座塔中",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@D98",
+  "off": 3480,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362104
+   ]
+  ],
+  "idx": 57,
+  "zh": "但是，最近那封印之力飞快",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@D84",
+  "off": 3460,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148362108
+   ]
+  ],
+  "idx": 58,
+  "zh": "变弱了。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@D58",
+  "off": 3416,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362112
+   ]
+  ],
+  "idx": 59,
+  "zh": "我们一族在那场战斗中，几乎用尽了",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@D2C",
+  "off": 3372,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362116
+   ]
+  ],
+  "idx": 60,
+  "zh": "所有力量，已没有能对抗他的法术",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@D18",
+  "off": 3352,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148362120
+   ]
+  ],
+  "idx": 61,
+  "zh": "了。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@D04",
+  "off": 3332,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148362124
+   ]
+  ],
+  "idx": 62,
+  "zh": "除你之外。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@CD8",
+  "off": 3288,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362128
+   ]
+  ],
+  "idx": 63,
+  "zh": "你继承了我们之中数一数二的",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@CAC",
+  "off": 3244,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362132
+   ]
+  ],
+  "idx": 64,
+  "zh": "力量。那是只有艾森一族直系",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@C8C",
+  "off": 3212,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148362136
+   ]
+  ],
+  "idx": 65,
+  "zh": "才能使用的「临界体力」。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@C80",
+  "off": 3200,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148362140
+   ]
+  ],
+  "idx": 66,
+  "zh": "临界体力？",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@C54",
+  "off": 3156,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362144
+   ]
+  ],
+  "idx": 67,
+  "zh": "对我们而言，吸血意味着永远下去",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@C28",
+  "off": 3112,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362148
+   ]
+  ],
+  "idx": 68,
+  "zh": "生命，但对直系而言还另有",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@C20",
+  "off": 3104,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148362152
+   ]
+  ],
+  "idx": 69,
+  "zh": "意思",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@BFC",
+  "off": 3068,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148362156
+   ]
+  ],
+  "idx": 70,
+  "zh": "通过利用人类来生产临界体力，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@BD0",
+  "off": 3024,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362160
+   ]
+  ],
+  "idx": 71,
+  "zh": "可以获得更强的战斗力与恢复力",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@BC8",
+  "off": 3016,
+  "size": 6,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148362164
+   ]
+  ],
+  "idx": 72,
+  "zh": "的。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@B9C",
+  "off": 2972,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362168
+   ]
+  ],
+  "idx": 73,
+  "zh": "只要你运用临界体力，150年前",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@B84",
+  "off": 2948,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148362172
+   ]
+  ],
+  "idx": 74,
+  "zh": "我们未能做到的，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@B80",
+  "off": 2944,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148362176
+   ]
+  ],
+  "idx": 75,
+  "zh": "也",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@B64",
+  "off": 2916,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148362180
+   ]
+  ],
+  "idx": 76,
+  "zh": "能从这个世上消去了。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@B38",
+  "off": 2872,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362184
+   ]
+  ],
+  "idx": 77,
+  "zh": "事情紧急，你马上从这里出发吧。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@B10",
+  "off": 2832,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362188
+   ]
+  ],
+  "idx": 78,
+  "zh": "到梅多基亚村，我让露莎莉做",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@B04",
+  "off": 2820,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148362192
+   ]
+  ],
+  "idx": 79,
+  "zh": "你的向导。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@ADC",
+  "off": 2780,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362196
+   ]
+  ],
+  "idx": 80,
+  "zh": "罪恶的血族所带来的苦难，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@AB4",
+  "off": 2740,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362200
+   ]
+  ],
+  "idx": 81,
+  "zh": "请用你的力量阻止它",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@AAC",
+  "off": 2732,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148362204
+   ]
+  ],
+  "idx": 82,
+  "zh": "吧。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@AA0",
+  "off": 2720,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148362208
+   ]
+  ],
+  "idx": 83,
+  "zh": "拜托了，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@A9C",
+  "off": 2716,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148362212
+   ]
+  ],
+  "idx": 84,
+  "zh": "「",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@A88",
+  "off": 2696,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148362216
+   ]
+  ],
+  "idx": 85,
+  "note": "Christopher's thought; the inserted name is player 2 (Duran).",
+  "zh": "」、「临界体力」",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@A70",
+  "off": 2672,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148362220
+   ]
+  ],
+  "idx": 86,
+  "zh": "尽是些我不知道的事",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@A50",
+  "off": 2640,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148362224
+   ]
+  ],
+  "idx": 87,
+  "zh": "事情我已听拉加什大人说了。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@A24",
+  "off": 2596,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362228
+   ]
+  ],
+  "idx": 88,
+  "zh": "梅多基亚村由我来带路吧。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@A0C",
+  "off": 2572,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148362232
+   ]
+  ],
+  "idx": 89,
+  "zh": "来，我们出发吧。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@9EC",
+  "off": 2540,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148362236
+   ]
+  ],
+  "idx": 90,
+  "zh": "您终于醒来了呢。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@9C4",
+  "off": 2500,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362240
+   ]
+  ],
+  "idx": 91,
+  "zh": "我一直在等待这一刻。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@9B8",
+  "off": 2488,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148362244
+   ]
+  ],
+  "idx": 92,
+  "note": "Leading space: follows the shared '...' row.",
+  "zh": "你是？",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@9B0",
+  "off": 2480,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148362248
+   ]
+  ],
+  "idx": 93,
+  "zh": "大人",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@994",
+  "off": 2452,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148362252
+   ]
+  ],
+  "idx": 94,
+  "zh": "我叫奥尔戈。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@96C",
+  "off": 2412,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362256
+   ]
+  ],
+  "idx": 95,
+  "zh": "我把这座塔当作住处，一直等待着",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@948",
+  "off": 2376,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148362260
+   ]
+  ],
+  "idx": 96,
+  "zh": "您封印解除的那一天。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@920",
+  "off": 2336,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362264
+   ]
+  ],
+  "idx": 97,
+  "zh": "请让我成为您的使魔，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@908",
+  "off": 2312,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148362268
+   ]
+  ],
+  "idx": 98,
+  "zh": "任何事都请吩咐。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@8E4",
+  "off": 2276,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148362272
+   ]
+  ],
+  "idx": 99,
+  "note": "Leading space: follows the shared '...' row.",
+  "zh": "我没有被封印在这座塔时的记忆。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@8C4",
+  "off": 2244,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148362276
+   ]
+  ],
+  "idx": 100,
+  "zh": "为什么就是想不起来呢",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@89C",
+  "off": 2204,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362280
+   ]
+  ],
+  "idx": 101,
+  "zh": "主人您沉睡了100多年",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@874",
+  "off": 2164,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362284
+   ]
+  ],
+  "idx": 102,
+  "zh": "，记忆有些模糊的地方",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@858",
+  "off": 2136,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148362288
+   ]
+  ],
+  "idx": 103,
+  "zh": "也是没办法的。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@82C",
+  "off": 2092,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362292
+   ]
+  ],
+  "idx": 104,
+  "zh": "随着时间过去，您总会想起来的。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@808",
+  "off": 2056,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148362296
+   ]
+  ],
+  "idx": 105,
+  "zh": "你刚才说了「封印」吧？",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@7F8",
+  "off": 2040,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148362300
+   ]
+  ],
+  "idx": 106,
+  "zh": "是的。这座塔，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@7EC",
+  "off": 2028,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148362304
+   ]
+  ],
+  "idx": 107,
+  "zh": "大人无法",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@7C0",
+  "off": 1984,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362308
+   ]
+  ],
+  "idx": 108,
+  "zh": "到外面去，这里被张开了结界。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@798",
+  "off": 1944,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362312
+   ]
+  ],
+  "idx": 109,
+  "zh": "要解开结界，必须让人类来",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@778",
+  "off": 1912,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148362316
+   ]
+  ],
+  "idx": 110,
+  "zh": "打开这座塔入口的门。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@750",
+  "off": 1872,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362320
+   ]
+  ],
+  "idx": 111,
+  "zh": "因为我或其他血族的手",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@728",
+  "off": 1832,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362324
+   ]
+  ],
+  "idx": 112,
+  "zh": "是无法解开封印的。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@720",
+  "off": 1824,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148362328
+   ]
+  ],
+  "idx": 113,
+  "zh": "人类",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@71C",
+  "off": 1820,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148362332
+   ]
+  ],
+  "idx": 114,
+  "zh": "去",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@700",
+  "off": 1792,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148362336
+   ]
+  ],
+  "idx": 115,
+  "zh": "开门才行吗。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@6D4",
+  "off": 1748,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362340
+   ]
+  ],
+  "idx": 116,
+  "zh": "若是我的话，可以从窗缝出去",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@6AC",
+  "off": 1708,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362344
+   ]
+  ],
+  "idx": 117,
+  "zh": "但我无法解开封印。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@680",
+  "off": 1664,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362348
+   ]
+  ],
+  "idx": 118,
+  "zh": "村里的人都害怕，连这座塔",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@670",
+  "off": 1648,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148362352
+   ]
+  ],
+  "idx": 119,
+  "zh": "都不敢靠近。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@64C",
+  "off": 1612,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148362356
+   ]
+  ],
+  "idx": 120,
+  "zh": "怎样才能让人解开封印呢？",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@620",
+  "off": 1568,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362360
+   ]
+  ],
+  "idx": 121,
+  "zh": "村里人不行的话，就从别处",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@604",
+  "off": 1540,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148362364
+   ]
+  ],
+  "idx": 122,
+  "zh": "引一个人过来就是了。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@5FC",
+  "off": 1532,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148362368
+   ]
+  ],
+  "idx": 123,
+  "zh": "信",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@5F0",
+  "off": 1520,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148362372
+   ]
+  ],
+  "idx": 124,
+  "note": "Follows the shared '...' row: 'A letter...?'",
+  "zh": "吗？",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@5E0",
+  "off": 1504,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148362376
+   ]
+  ],
+  "idx": 125,
+  "zh": "奥尔戈，把这个",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@5BC",
+  "off": 1468,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148362380
+   ]
+  ],
+  "idx": 126,
+  "zh": "把它送到英国专利代理人协会",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@5B0",
+  "off": 1456,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148362384
+   ]
+  ],
+  "idx": 127,
+  "zh": "去安排吧。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@59C",
+  "off": 1436,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148362388
+   ]
+  ],
+  "idx": 128,
+  "zh": "是，主人。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@574",
+  "off": 1396,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362392
+   ]
+  ],
+  "idx": 129,
+  "zh": "……乔纳森·哈克的日记……",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@568",
+  "off": 1384,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148362396
+   ]
+  ],
+  "idx": 130,
+  "zh": "＜读书＞",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@558",
+  "off": 1368,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148362400
+   ]
+  ],
+  "idx": 131,
+  "zh": "＜不读＞",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@548",
+  "off": 1352,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148362404
+   ]
+  ],
+  "idx": 132,
+  "zh": "＜8月21日＞",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@518",
+  "off": 1304,
+  "size": 44,
+  "slot": 47,
+  "refs": [
+   [
+    "ptr",
+    2148362408
+   ]
+  ],
+  "idx": 133,
+  "zh": "穿过7道口的山间，我终于来到",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@4EC",
+  "off": 1260,
+  "size": 42,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362412
+   ]
+  ],
+  "idx": 134,
+  "zh": "了遥望艾森之塔的黑之山口。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@4BC",
+  "off": 1212,
+  "size": 44,
+  "slot": 47,
+  "refs": [
+   [
+    "ptr",
+    2148362416
+   ]
+  ],
+  "idx": 135,
+  "zh": "我走神了一阵，看着着",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@4A8",
+  "off": 1192,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148362420
+   ]
+  ],
+  "idx": 136,
+  "zh": "烟中塔影。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@478",
+  "off": 1144,
+  "size": 44,
+  "slot": 47,
+  "refs": [
+   [
+    "ptr",
+    2148362424
+   ]
+  ],
+  "idx": 137,
+  "zh": "眼下是广大的牧草地，稀落的民房，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@450",
+  "off": 1104,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362428
+   ]
+  ],
+  "idx": 138,
+  "zh": "村中央还有一座小教堂。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@424",
+  "off": 1060,
+  "size": 42,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362432
+   ]
+  ],
+  "idx": 139,
+  "zh": "这村子总让人觉得有些沉闷，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@404",
+  "off": 1028,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148362436
+   ]
+  ],
+  "idx": 140,
+  "zh": "是因为天气暗冷吗？",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@3D4",
+  "off": 980,
+  "size": 44,
+  "slot": 47,
+  "refs": [
+   [
+    "ptr",
+    2148362440
+   ]
+  ],
+  "idx": 141,
+  "zh": "我已开始怀念大都市伦敦的热闹",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@3C8",
+  "off": 968,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148362444
+   ]
+  ],
+  "idx": 142,
+  "zh": "了。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@3B8",
+  "off": 952,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148362448
+   ]
+  ],
+  "idx": 143,
+  "zh": "＜8月22日＞",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@38C",
+  "off": 908,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362452
+   ]
+  ],
+  "idx": 144,
+  "zh": "我从英国本土来到这东边的",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@368",
+  "off": 872,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148362456
+   ]
+  ],
+  "idx": 145,
+  "zh": "梅多基亚之地，是因为",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@33C",
+  "off": 828,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362460
+   ]
+  ],
+  "idx": 146,
+  "note": "Script appends this row to the 368 line after a button wait (no newline); leading space added.",
+  "zh": "受瓦拉夫尔伯爵书信请求，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@318",
+  "off": 792,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148362464
+   ]
+  ],
+  "idx": 147,
+  "zh": "办理位于伦敦的宅邸",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@304",
+  "off": 772,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148362468
+   ]
+  ],
+  "idx": 148,
+  "zh": "买卖合同。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@2E0",
+  "off": 736,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148362472
+   ]
+  ],
+  "idx": 149,
+  "zh": "对我这个专利代理人来说，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@2B8",
+  "off": 696,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362476
+   ]
+  ],
+  "idx": 150,
+  "zh": "下下这份合同是一大考验。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@288",
+  "off": 648,
+  "size": 44,
+  "slot": 47,
+  "refs": [
+   [
+    "ptr",
+    2148362480
+   ]
+  ],
+  "idx": 151,
+  "zh": "这件工作只要成功，一件",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@25C",
+  "off": 604,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148362484
+   ]
+  ],
+  "idx": 152,
+  "zh": "光荣的亲事就会为我安排。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@24C",
+  "off": 588,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148362488
+   ]
+  ],
+  "idx": 153,
+  "zh": "＜8月26日＞",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@224",
+  "off": 548,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362492
+   ]
+  ],
+  "idx": 154,
+  "zh": "终于到了拜见伯爵的时候。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1FC",
+  "off": 508,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362496
+   ]
+  ],
+  "idx": 155,
+  "zh": "我推开了古塔的门，应邀而入。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1D4",
+  "off": 468,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362500
+   ]
+  ],
+  "idx": 156,
+  "zh": "向伯爵说明伦敦宅邸的位置，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1AC",
+  "off": 428,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362504
+   ]
+  ],
+  "idx": 157,
+  "zh": "办完了一应文件手续之后，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@18C",
+  "off": 396,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148362508
+   ]
+  ],
+  "idx": 158,
+  "zh": "我得知了这个人物",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@178",
+  "off": 376,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148362512
+   ]
+  ],
+  "idx": 159,
+  "note": "Followed by shared '...' + '.' rows: 'this man....'",
+  "zh": "惊人的秘密",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@164",
+  "off": 356,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148362516
+   ]
+  ],
+  "idx": 160,
+  "zh": "＜10月21日＞",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@14C",
+  "off": 332,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148362520
+   ]
+  ],
+  "idx": 161,
+  "zh": "那之后过了几个月……。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@11C",
+  "off": 284,
+  "size": 44,
+  "slot": 47,
+  "refs": [
+   [
+    "ptr",
+    2148362524
+   ]
+  ],
+  "idx": 162,
+  "zh": "我作为吸血鬼猎人再次来到这片",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@EC",
+  "off": 236,
+  "size": 44,
+  "slot": 47,
+  "refs": [
+   [
+    "ptr",
+    2148362528
+   ]
+  ],
+  "idx": 163,
+  "zh": "土地。现在寄住在村里的教会。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@C4",
+  "off": 196,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362532
+   ]
+  ],
+  "idx": 164,
+  "zh": "难以置信，但伯爵无疑是",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@AC",
+  "off": 172,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148362536
+   ]
+  ],
+  "idx": 165,
+  "zh": "袭击人类的吸血鬼。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@84",
+  "off": 132,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148362540
+   ]
+  ],
+  "idx": 166,
+  "zh": "杰克·苏厄德医生的检验也",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@6C",
+  "off": 108,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148362544
+   ]
+  ],
+  "idx": 167,
+  "zh": "证实了这一点。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@64",
+  "off": 100,
+  "size": 6,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148362548
+   ]
+  ],
+  "idx": 168,
+  "zh": "我们要",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@4C",
+  "off": 76,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148362552
+   ]
+  ],
+  "idx": 169,
+  "note": "Continues into the unextracted string at offset 0x1C (see @64 note).",
+  "zh": "·瓦拉夫尔伯爵的",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1C",
+  "off": 28,
+  "size": 44,
+  "slot": 47,
+  "refs": [
+   [
+    "ptr",
+    2148362556
+   ]
+  ],
+  "idx": 170,
+  "note": "added after slice 002 report (pointer into \"--\" run)",
+  "zh": "可怕野心，无论如何都要阻止。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@12B8",
+  "off": 4792,
+  "size": 204,
+  "slot": 207,
+  "refs": [
+   [
+    "code",
+    2148347856
+   ],
+   [
+    "code",
+    2148348508
+   ],
+   [
+    "code",
+    2148349100
+   ]
+  ],
+  "zh": "未给出名字",
+  "zh_done": true,
+  "zh_note": "名字输入网格行：构建时按 NAME_GRID 特殊处理（拉丁字母网格），这里只译末尾提示语"
+ },
+ {
+  "id": "OPN.BIN@13A8",
+  "off": 5032,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "code",
+    2148350344
+   ]
+  ],
+  "en": "Chris",
+  "zh": "Chris",
+  "zh_done": true,
+  "zh_note": "默认玩家名（拉丁字母名字输入，沿用英文版）"
+ },
+ {
+  "id": "OPN.BIN@13B8",
+  "off": 5048,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "code",
+    2148350352
+   ]
+  ],
+  "en": "Duran",
+  "zh": "杜兰",
+  "zh_done": true,
+  "zh_note": "默认玩家名；拉丁字母名字输入下英文版用 Duran（5 格 > 日文 4 格），构建时二选一"
+ },
+ {
+  "id": "OPN.BIN@13C4",
+  "off": 5060,
+  "size": 8,
+  "slot": 8,
+  "refs": [
+   [
+    "code",
+    2148350644
+   ]
+  ],
+  "note": "Name-entry screen title.",
+  "zh": "给出名字",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@13E0",
+  "off": 5088,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148363328
+   ]
+  ],
+  "zh": "15",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@13E8",
+  "off": 5096,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148363324
+   ]
+  ],
+  "zh": "14",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@13F0",
+  "off": 5104,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148363320
+   ]
+  ],
+  "zh": "13",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@13F8",
+  "off": 5112,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148363316
+   ]
+  ],
+  "zh": "12",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1400",
+  "off": 5120,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148363312
+   ]
+  ],
+  "zh": "11",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1408",
+  "off": 5128,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148363308
+   ]
+  ],
+  "zh": "10",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1410",
+  "off": 5136,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148363304
+   ]
+  ],
+  "zh": "9",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1414",
+  "off": 5140,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148363300
+   ]
+  ],
+  "zh": "8",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1418",
+  "off": 5144,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148363296
+   ]
+  ],
+  "zh": "7",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@141C",
+  "off": 5148,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148363292
+   ]
+  ],
+  "zh": "6",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1420",
+  "off": 5152,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148363288
+   ]
+  ],
+  "zh": "5",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1424",
+  "off": 5156,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148363284
+   ]
+  ],
+  "zh": "4",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1428",
+  "off": 5160,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148363280
+   ]
+  ],
+  "zh": "3",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@142C",
+  "off": 5164,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148363276
+   ]
+  ],
+  "zh": "2",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1430",
+  "off": 5168,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148363272
+   ]
+  ],
+  "zh": "1",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1434",
+  "off": 5172,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148363268
+   ]
+  ],
+  "zh": "0",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1438",
+  "off": 5176,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148363356
+   ]
+  ],
+  "note": "Memory card messages: rows are stored in reverse display order; read as @145C then @1438, @14A8 then @1484.",
+  "zh": "需要2个区块的空闲容量。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@145C",
+  "off": 5212,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148363352
+   ]
+  ],
+  "zh": "要保存这个游戏的数据，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@1484",
+  "off": 5252,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148363348
+   ]
+  ],
+  "zh": "就无法保存数据。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@14A8",
+  "off": 5288,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148363344
+   ]
+  ],
+  "zh": "虽然可以玩到最后，",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@14CC",
+  "off": 5324,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148363340
+   ]
+  ],
+  "zh": "但记忆卡容量不足。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@14F4",
+  "off": 5364,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148363336
+   ]
+  ],
+  "zh": "未找到记忆卡。",
+  "zh_done": true
+ },
+ {
+  "id": "OPN.BIN@151C",
+  "off": 5404,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148363332
+   ]
+  ],
+  "zh": "检查检查检查",
+  "zh_done": true
+ }
+]

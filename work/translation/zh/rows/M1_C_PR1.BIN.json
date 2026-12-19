@@ -1,0 +1,720 @@
+[
+ {
+  "id": "PR1.BIN@4C8",
+  "off": 1224,
+  "size": 38,
+  "slot": 38,
+  "refs": [
+   [
+    "ptr",
+    2148343700
+   ]
+  ],
+  "idx": 0,
+  "zh": "暂时就在这座废弃的港口",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@4B4",
+  "off": 1204,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148343704
+   ]
+  ],
+  "idx": 1,
+  "zh": "藏着一阵吧。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@4AC",
+  "off": 1196,
+  "size": 6,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148343708
+   ]
+  ],
+  "idx": 2,
+  "note": "Followed by the partner-name opcode and @4A8 on the same line: 'Most likely {PARTNER_NAME}, too,'.",
+  "zh": "恐怕",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@4A8",
+  "off": 1192,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148343712
+   ]
+  ],
+  "idx": 3,
+  "zh": "也",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@484",
+  "off": 1156,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148343716
+   ]
+  ],
+  "idx": 4,
+  "zh": "在等待出港的时机吧。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@460",
+  "off": 1120,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148343720
+   ]
+  ],
+  "idx": 5,
+  "zh": "和梅多基亚相比，这里真是",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@450",
+  "off": 1104,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148343724
+   ]
+  ],
+  "idx": 6,
+  "zh": "大得多的城市。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@434",
+  "off": 1076,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148343728
+   ]
+  ],
+  "idx": 7,
+  "zh": "先调查一下城里的情况吧。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@418",
+  "off": 1048,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148343732
+   ]
+  ],
+  "idx": 8,
+  "note": "Duran to Orgo. Rows regrouped: 'London estate' moved to @3F8.",
+  "zh": "奥尔戈，把棺材送到伦敦的",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@3F8",
+  "off": 1016,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148343736
+   ]
+  ],
+  "idx": 9,
+  "zh": "宅邸，去安排好。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@3DC",
+  "off": 988,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148343740
+   ]
+  ],
+  "idx": 10,
+  "zh": "明白了，主人。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@3B4",
+  "off": 948,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148343744
+   ]
+  ],
+  "idx": 11,
+  "note": "Duran.",
+  "zh": "离船出港还有不少时间。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@38C",
+  "off": 908,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148343748
+   ]
+  ],
+  "idx": 12,
+  "zh": "看来要在这城里暂住一阵了。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@380",
+  "off": 896,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148343752
+   ]
+  ],
+  "idx": 13,
+  "zh": "大人……",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@358",
+  "off": 856,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148343756
+   ]
+  ],
+  "idx": 14,
+  "zh": "我们终于要结为夫妻了呢。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@340",
+  "off": 832,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148343760
+   ]
+  ],
+  "idx": 15,
+  "zh": "简直像做梦一样。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@31C",
+  "off": 796,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148343764
+   ]
+  ],
+  "idx": 16,
+  "note": "Duran (flashback).",
+  "zh": "罗维娜，我本想等婚礼之后，",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@2F8",
+  "off": 760,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148343768
+   ]
+  ],
+  "idx": 17,
+  "zh": "举行仪式，正式迎你入族，",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@2E0",
+  "off": 736,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148343772
+   ]
+  ],
+  "idx": 18,
+  "zh": "我本是这么打算的。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@2D0",
+  "off": 720,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148343776
+   ]
+  ],
+  "idx": 19,
+  "zh": "可是……",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@2AC",
+  "off": 684,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148343780
+   ]
+  ],
+  "idx": 20,
+  "zh": "若成为族中一员，得到永远的生命，",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@284",
+  "off": 644,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148343784
+   ]
+  ],
+  "idx": 21,
+  "zh": "但作为代价，也会失去一些东西。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@258",
+  "off": 600,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148343788
+   ]
+  ],
+  "idx": 22,
+  "zh": "以你的能力，白天享受日光",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@240",
+  "off": 576,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148343792
+   ]
+  ],
+  "idx": 23,
+  "zh": "恐怕是办不到了。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@21C",
+  "off": 540,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148343796
+   ]
+  ],
+  "idx": 24,
+  "zh": "还有，你手中那束花……",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@1F8",
+  "off": 504,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148343800
+   ]
+  ],
+  "idx": 25,
+  "zh": "花绝不会让魔物靠近。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@1D0",
+  "off": 464,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148343804
+   ]
+  ],
+  "idx": 26,
+  "zh": "无论我们觉得它多么美丽，",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@1A8",
+  "off": 424,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148343808
+   ]
+  ],
+  "idx": 27,
+  "zh": "却永远无法动它……",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@194",
+  "off": 404,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148343812
+   ]
+  ],
+  "idx": 28,
+  "note": "Followed on the same line by @190 printed six times with pauses: '......'.",
+  "zh": "若强行动，",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@190",
+  "off": 400,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148343816
+   ]
+  ],
+  "idx": 29,
+  "note": "Shared: printed six times after @194 and six times after @180, each with a pause, giving '......' (same approach as EP0@8FC / EP1@FC).",
+  "zh": "…",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@184",
+  "off": 388,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148343820
+   ]
+  ],
+  "idx": 30,
+  "zh": "就会这样。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@180",
+  "off": 384,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148343824
+   ]
+  ],
+  "idx": 31,
+  "note": "Rowena's startled cry (lone ！), followed by @190 x6: 'Ah!......'. Same rendering as EP1@5C.",
+  "zh": "！",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@154",
+  "off": 340,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148343828
+   ]
+  ],
+  "idx": 32,
+  "note": "Duran.",
+  "zh": "对如此深爱花的你来说，",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@12C",
+  "off": 300,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148343832
+   ]
+  ],
+  "idx": 33,
+  "zh": "一直做人类或许会更幸福",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@118",
+  "off": 280,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148343836
+   ]
+  ],
+  "idx": 34,
+  "zh": "也说不定……",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@108",
+  "off": 264,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148343840
+   ]
+  ],
+  "idx": 35,
+  "note": "Messenger (soldier); followed by the player-name opcode and @100: 'Pardon me, {PLAYER_NAME}, my lord.' Trailing space.",
+  "zh": "失礼了，",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@100",
+  "off": 256,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148343844
+   ]
+  ],
+  "idx": 36,
+  "zh": "大人",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@F4",
+  "off": 244,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148343848
+   ]
+  ],
+  "idx": 37,
+  "note": "Duran.",
+  "zh": "什么事！",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@CC",
+  "off": 204,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148343852
+   ]
+  ],
+  "idx": 38,
+  "zh": "与我梅多基亚相接的拉科瓦军",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@A4",
+  "off": 164,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148343856
+   ]
+  ],
+  "idx": 39,
+  "zh": "已进入领内，刚收到消息。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@8C",
+  "off": 140,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148343860
+   ]
+  ],
+  "idx": 40,
+  "note": "Duran; same opening as EP0@364/EP1@898 ('Very well. I shall come at once'), 'go' here since he leaves for the front.",
+  "zh": "知道了，我马上就去。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@70",
+  "off": 112,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148343864
+   ]
+  ],
+  "idx": 41,
+  "zh": "你去集合士兵。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@64",
+  "off": 100,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148343868
+   ]
+  ],
+  "idx": 42,
+  "note": "Messenger.",
+  "zh": "是！",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@3C",
+  "off": 60,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148343872
+   ]
+  ],
+  "idx": 43,
+  "note": "Duran.",
+  "zh": "罗维娜，十天后我就回来……",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@28",
+  "off": 40,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148343876
+   ]
+  ],
+  "idx": 44,
+  "zh": "等着我。",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@1C",
+  "off": 28,
+  "size": 8,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148343880
+   ]
+  ],
+  "idx": 45,
+  "zh": "出发！",
+  "zh_done": true
+ },
+ {
+  "id": "PR1.BIN@4",
+  "off": 4,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148343884
+   ]
+  ],
+  "idx": 46,
+  "zh": "任何人都绝不饶恕！",
+  "zh_done": true
+ }
+]

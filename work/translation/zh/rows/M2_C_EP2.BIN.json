@@ -1,0 +1,810 @@
+[
+ {
+  "id": "EP2.BIN@548",
+  "off": 1352,
+  "size": 30,
+  "slot": 30,
+  "refs": [
+   [
+    "ptr",
+    2148371284
+   ]
+  ],
+  "idx": 0,
+  "note": "Christopher (side 11) after the final battle, Christopher-scenario ending (script D1FE). The row also turns up in data runs at 718C-A64F (tables, not dialogue).",
+  "zh": "这样，真的就是最后了……！！",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@520",
+  "off": 1312,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148371288
+   ]
+  ],
+  "idx": 1,
+  "note": "Duran (side 12), defeated, to Christopher.",
+  "zh": "什么时候学会了如此强大的力量？",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@4F4",
+  "off": 1268,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148371292
+   ]
+  ],
+  "idx": 2,
+  "zh": "看来是我小看了你的力量……",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@4CC",
+  "off": 1228,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148371296
+   ]
+  ],
+  "idx": 3,
+  "zh": "带着这致命伤享受日光的话，",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@4B0",
+  "off": 1200,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148371300
+   ]
+  ],
+  "idx": 4,
+  "zh": "我大概会化为土吧。",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@484",
+  "off": 1156,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148371304
+   ]
+  ],
+  "idx": 5,
+  "zh": "然后从永远的苦痛中解放……",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@468",
+  "off": 1128,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148371308
+   ]
+  ],
+  "idx": 6,
+  "zh": "不，怕不会那样。",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@440",
+  "off": 1088,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148371312
+   ]
+  ],
+  "idx": 7,
+  "zh": "血族是无法从永远的苦痛中",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@428",
+  "off": 1064,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148371316
+   ]
+  ],
+  "idx": 8,
+  "zh": "逃的……",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@418",
+  "off": 1048,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148371320
+   ]
+  ],
+  "idx": 9,
+  "zh": "你迟早也会，",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@3EC",
+  "off": 1004,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148371324
+   ]
+  ],
+  "idx": 10,
+  "zh": "有尝到那份苦痛的时候……",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@3D8",
+  "off": 984,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148371328
+   ]
+  ],
+  "idx": 11,
+  "note": "Rose (side 12); preceded by the player-name opcode: '{PLAYER_NAME}, I've been waiting for you.'",
+  "zh": "，我一直在等你。",
+  "zh_done": true,
+  "zh_note": "接在名字后：{NAME}，我一直在等你。"
+ },
+ {
+  "id": "EP2.BIN@3B8",
+  "off": 952,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148371332
+   ]
+  ],
+  "idx": 12,
+  "zh": "来吧，带我一起走。",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@39C",
+  "off": 924,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148371336
+   ]
+  ],
+  "idx": 13,
+  "zh": "拉加什会吃惊吧，",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@378",
+  "off": 888,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148371340
+   ]
+  ],
+  "idx": 14,
+  "zh": "如果我带着新娘回去……",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@360",
+  "off": 864,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148371344
+   ]
+  ],
+  "idx": 15,
+  "zh": "不过，我已经决定了。",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@340",
+  "off": 832,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148371348
+   ]
+  ],
+  "idx": 16,
+  "zh": "罗丝，要和你结婚。",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@324",
+  "off": 804,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148371352
+   ]
+  ],
+  "idx": 17,
+  "zh": "一起回我的城堡吧。",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@300",
+  "off": 768,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148371356
+   ]
+  ],
+  "idx": 18,
+  "zh": "迟早会正式迎你入族。",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@2E4",
+  "off": 740,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148371360
+   ]
+  ],
+  "idx": 19,
+  "zh": "罗丝，我爱你……",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@2C0",
+  "off": 704,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148371364
+   ]
+  ],
+  "idx": 20,
+  "zh": "看来不吃点苦头你是不会明白的。",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@2A8",
+  "off": 680,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148371368
+   ]
+  ],
+  "idx": 21,
+  "zh": "这就是你的最后。",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@29C",
+  "off": 668,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148371372
+   ]
+  ],
+  "idx": 22,
+  "note": "Rose (side 11), stepping in; trailing space: followed by the player-name opcode (Duran in this scenario) and @298: 'Please, {PLAYER_NAME}.'",
+  "zh": "求你了，",
+  "zh_done": true,
+  "zh_note": "后接名字与 @298「。」：求你了，{NAME}。"
+ },
+ {
+  "id": "EP2.BIN@298",
+  "off": 664,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148371376
+   ]
+  ],
+  "idx": 23,
+  "zh": "。",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@278",
+  "off": 632,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148371380
+   ]
+  ],
+  "idx": 24,
+  "zh": "别再这样做了……",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@26C",
+  "off": 620,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148371384
+   ]
+  ],
+  "idx": 25,
+  "note": "Duran.",
+  "zh": "……！？",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@254",
+  "off": 596,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148371388
+   ]
+  ],
+  "idx": 26,
+  "note": "Duran sees Rowena in Rose.",
+  "zh": "罗、罗维娜……",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@248",
+  "off": 584,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148371392
+   ]
+  ],
+  "idx": 27,
+  "note": "Duran to his opponent. Followed by @244 three times with pauses: 'Your name...'.",
+  "zh": "你的名字",
+  "zh_done": true,
+  "zh_note": "后接 @244「…」×3"
+ },
+ {
+  "id": "EP2.BIN@244",
+  "off": 580,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148371396
+   ]
+  ],
+  "idx": 28,
+  "note": "Printed three times with pauses -> '...' (after @248, and after the partner name in D2E3: '{PARTNER_NAME}...').",
+  "zh": "…",
+  "zh_done": true,
+  "zh_note": "与 M2#265 同译法（三个拼成………）"
+ },
+ {
+  "id": "EP2.BIN@23C",
+  "off": 572,
+  "size": 6,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148371400
+   ]
+  ],
+  "idx": 29,
+  "note": "Trailing space: pause, then the partner-name opcode and @228 on the same line: '...was {PARTNER_NAME}, you said...'.",
+  "zh": "……是",
+  "zh_done": true,
+  "zh_note": "后接名字与 @228「，你说的吧……」"
+ },
+ {
+  "id": "EP2.BIN@228",
+  "off": 552,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148371404
+   ]
+  ],
+  "idx": 30,
+  "zh": "，你说的吧……",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@21C",
+  "off": 540,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148371408
+   ]
+  ],
+  "idx": 31,
+  "zh": "大人……，",
+  "zh_done": true,
+  "zh_note": "接在名字后：{NAME}大人……，"
+ },
+ {
+  "id": "EP2.BIN@1FC",
+  "off": 508,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148371412
+   ]
+  ],
+  "idx": 32,
+  "zh": "我，怀上孩子了。",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@1DC",
+  "off": 476,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148371416
+   ]
+  ],
+  "idx": 33,
+  "note": "「」 rendered as ASCII double quotes (as PR2@1AC).",
+  "zh": "然后呢，女孩就叫「罗丝」",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@1CC",
+  "off": 460,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148371420
+   ]
+  ],
+  "idx": 34,
+  "note": "Followed by the partner-name opcode and @1C4: 'and if it's a boy, \"{PARTNER_NAME}\"...'.",
+  "zh": "男孩就叫「",
+  "zh_done": true,
+  "zh_note": "后接名字与 @1C4「」」"
+ },
+ {
+  "id": "EP2.BIN@1C4",
+  "off": 452,
+  "size": 4,
+  "slot": 7,
+  "refs": [
+   [
+    "ptr",
+    2148371424
+   ]
+  ],
+  "idx": 35,
+  "zh": "」",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@1A4",
+  "off": 420,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148371428
+   ]
+  ],
+  "idx": 36,
+  "note": "Lower case: continues the sentence across the line break. 'our' = Rowena and her husband (settled by the scene).",
+  "zh": "我打算这样取名的……",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@18C",
+  "off": 396,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148371432
+   ]
+  ],
+  "idx": 37,
+  "note": "Menu choice; 『』 rendered as <> (STC precedent).",
+  "zh": "＜给敌人最后一下＞",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@174",
+  "off": 372,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148371436
+   ]
+  ],
+  "idx": 38,
+  "note": "Menu choice.",
+  "zh": "＜停止进犯＞",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@15C",
+  "off": 348,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148371440
+   ]
+  ],
+  "idx": 39,
+  "note": "Duran, in the branch after the menu (see report).",
+  "zh": "……罗维娜……",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@140",
+  "off": 320,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148371444
+   ]
+  ],
+  "idx": 40,
+  "zh": "你是要让我停止战斗",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@120",
+  "off": 288,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148371448
+   ]
+  ],
+  "idx": 41,
+  "zh": "吗……",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@10C",
+  "off": 268,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148371452
+   ]
+  ],
+  "idx": 42,
+  "zh": "罗维娜……",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@E8",
+  "off": 232,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148371456
+   ]
+  ],
+  "idx": 43,
+  "note": "Duran.",
+  "zh": "感伤不适合我……",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@E4",
+  "off": 228,
+  "size": 2,
+  "slot": 3,
+  "refs": [
+   [
+    "ptr",
+    2148371460
+   ]
+  ],
+  "idx": 44,
+  "note": "Follows the partner-name opcode at the start of a line: '{PARTNER_NAME},'.",
+  "zh": "，",
+  "zh_done": true,
+  "zh_note": "接在名字后"
+ },
+ {
+  "id": "EP2.BIN@C0",
+  "off": 192,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148371464
+   ]
+  ],
+  "idx": 45,
+  "zh": "从我眼前消失吧……！",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@A4",
+  "off": 164,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148371468
+   ]
+  ],
+  "idx": 46,
+  "note": "Closing narration (full page, 264 px). Line 2 starts with the player-name opcode (Duran).",
+  "zh": "冷而坏地活在这世上，",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@8C",
+  "off": 140,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148371472
+   ]
+  ],
+  "idx": 47,
+  "note": "Line reads '{PLAYER_NAME} Valaur, the Count,': the name opens the line, so 'Count' cannot precede it (glossary: Count Valaur). Leading space.",
+  "zh": "·瓦拉夫尔伯爵",
+  "zh_done": true,
+  "zh_note": "行首是玩家名：{NAME}·瓦拉乌尔伯爵"
+ },
+ {
+  "id": "EP2.BIN@78",
+  "off": 120,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148371476
+   ]
+  ],
+  "idx": 48,
+  "zh": "在此出生了。",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@54",
+  "off": 84,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148371480
+   ]
+  ],
+  "idx": 49,
+  "zh": "把人类只当作食物不断吃掉，",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@30",
+  "off": 48,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148371484
+   ]
+  ],
+  "idx": 50,
+  "zh": "他的身子，正是君临人类头顶的",
+  "zh_done": true
+ },
+ {
+  "id": "EP2.BIN@4",
+  "off": 4,
+  "size": 42,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148371488
+   ]
+  ],
+  "idx": 51,
+  "zh": "吸血鬼的真正样子吧……",
+  "zh_done": true
+ }
+]

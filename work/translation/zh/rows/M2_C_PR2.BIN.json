@@ -1,0 +1,555 @@
+[
+ {
+  "id": "PR2.BIN@424",
+  "off": 1060,
+  "size": 14,
+  "slot": 14,
+  "refs": [
+   [
+    "ptr",
+    2148337504
+   ]
+  ],
+  "idx": 0,
+  "note": "Protagonist's monologue on arrival (speaker byte 12); Christopher by context, since the partner opcode in @3F0/@3E4 names the one he is chasing.",
+  "zh": "伦敦……",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@3FC",
+  "off": 1020,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148337508
+   ]
+  ],
+  "idx": 1,
+  "note": "Wraps to 2 lines; box = 3 lines with @424.",
+  "zh": "这里就是被称为世界中心的大英帝国吗。",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@3F0",
+  "off": 1008,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148337512
+   ]
+  ],
+  "idx": 2,
+  "zh": "在此地",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@3E4",
+  "off": 996,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148337516
+   ]
+  ],
+  "idx": 3,
+  "zh": "的目的",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@3C4",
+  "off": 964,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148337520
+   ]
+  ],
+  "idx": 4,
+  "zh": "究竟是什么……。",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@3AC",
+  "off": 940,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148337524
+   ]
+  ],
+  "idx": 5,
+  "note": "Rose (unnamed young lady boarding a carriage; identified in @2A8).",
+  "zh": "啊，风把帽子带走了……",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@388",
+  "off": 904,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148337528
+   ]
+  ],
+  "idx": 6,
+  "note": "The man escorting Rose (unnamed; possibly Count Epstein, see report).",
+  "zh": "帽子的话，你应该有很多吧。",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@360",
+  "off": 864,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148337532
+   ]
+  ],
+  "idx": 7,
+  "zh": "现在我们正赶时间。你死了这条心吧。",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@354",
+  "off": 852,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148337536
+   ]
+  ],
+  "idx": 8,
+  "note": "Rose.",
+  "zh": "可是……",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@338",
+  "off": 824,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148337540
+   ]
+  ],
+  "idx": 9,
+  "note": "Same man, to the coachman.",
+  "zh": "好了，快赶车吧。",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@310",
+  "off": 784,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148337544
+   ]
+  ],
+  "idx": 10,
+  "note": "Protagonist (speaker byte 12). Rows regrouped: 'who just climbed into that carriage' moved to @2FC.",
+  "zh": "这顶帽子，是刚才坐上马车的",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@2FC",
+  "off": 764,
+  "size": 18,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148337548
+   ]
+  ],
+  "idx": 11,
+  "zh": "那位小姐的……。",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@2D0",
+  "off": 720,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148337552
+   ]
+  ],
+  "idx": 12,
+  "zh": "刚才那马车是爱泼斯坦家的吧。",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@2A8",
+  "off": 680,
+  "size": 36,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148337556
+   ]
+  ],
+  "idx": 13,
+  "zh": "那么，帽子的主人就是罗丝小姐了。",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@27C",
+  "off": 636,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148337560
+   ]
+  ],
+  "idx": 14,
+  "zh": "听说她美若天女，在皮卡迪利宅邸",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@254",
+  "off": 596,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148337564
+   ]
+  ],
+  "idx": 15,
+  "zh": "每天都有来求婚的家伙找上门来",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@238",
+  "off": 568,
+  "size": 24,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148337568
+   ]
+  ],
+  "idx": 16,
+  "zh": "，听说一直不断呢。",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@228",
+  "off": 552,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148337572
+   ]
+  ],
+  "idx": 17,
+  "note": "Protagonist.",
+  "zh": "罗丝吗……",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@204",
+  "off": 516,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148337576
+   ]
+  ],
+  "idx": 18,
+  "zh": "若是还能再见，帽子就",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@1F8",
+  "off": 504,
+  "size": 10,
+  "slot": 11,
+  "refs": [
+   [
+    "ptr",
+    2148337580
+   ]
+  ],
+  "idx": 19,
+  "zh": "还给她吧。",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@1D4",
+  "off": 468,
+  "size": 34,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148337584
+   ]
+  ],
+  "idx": 20,
+  "zh": "对了，你最近有没有听到",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@1AC",
+  "off": 428,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148337588
+   ]
+  ],
+  "idx": 21,
+  "note": "「」 rendered as ASCII double quotes.",
+  "zh": "把伦敦搞得满城风雨的「开膛手杰克」",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@190",
+  "off": 400,
+  "size": 26,
+  "slot": 27,
+  "refs": [
+   [
+    "ptr",
+    2148337592
+   ]
+  ],
+  "idx": 22,
+  "zh": "的传闻？",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@178",
+  "off": 376,
+  "size": 22,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148337596
+   ]
+  ],
+  "idx": 23,
+  "note": "Protagonist.",
+  "zh": "开膛手杰克？",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@168",
+  "off": 360,
+  "size": 12,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148337600
+   ]
+  ],
+  "idx": 24,
+  "note": "Passer-by; trailing 、 dropped (the next row starts a new line).",
+  "zh": "嗯……，",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@150",
+  "off": 336,
+  "size": 20,
+  "slot": 23,
+  "refs": [
+   [
+    "ptr",
+    2148337604
+   ]
+  ],
+  "idx": 25,
+  "note": "Lower-case: continues 'Yeah...' across the line break.",
+  "zh": "是个可怕的杀手。",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@124",
+  "off": 292,
+  "size": 40,
+  "slot": 43,
+  "refs": [
+   [
+    "ptr",
+    2148337608
+   ]
+  ],
+  "idx": 26,
+  "zh": "已经有好几个人死在他手上了。",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@100",
+  "off": 256,
+  "size": 32,
+  "slot": 35,
+  "refs": [
+   [
+    "ptr",
+    2148337612
+   ]
+  ],
+  "idx": 27,
+  "zh": "你说不定也会在伦敦街头走着走着",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@D8",
+  "off": 216,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148337616
+   ]
+  ],
+  "idx": 28,
+  "zh": "一下就撞上那个家伙哦！",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@C8",
+  "off": 200,
+  "size": 14,
+  "slot": 15,
+  "refs": [
+   [
+    "ptr",
+    2148337620
+   ]
+  ],
+  "idx": 29,
+  "zh": "要小心点啊。",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@A8",
+  "off": 168,
+  "size": 28,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148337624
+   ]
+  ],
+  "idx": 30,
+  "zh": "这里就是大都市伦敦……。",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@80",
+  "off": 128,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148337628
+   ]
+  ],
+  "idx": 31,
+  "note": "Rows regrouped: 'while I slept' moved to the front.",
+  "zh": "在我沉睡的这段时间里，似乎发生了",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@6C",
+  "off": 108,
+  "size": 16,
+  "slot": 19,
+  "refs": [
+   [
+    "ptr",
+    2148337632
+   ]
+  ],
+  "idx": 32,
+  "zh": "不少变化啊。",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@44",
+  "off": 68,
+  "size": 38,
+  "slot": 39,
+  "refs": [
+   [
+    "ptr",
+    2148337636
+   ]
+  ],
+  "idx": 33,
+  "zh": "他们似乎沉醉于所谓的科学发展，",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@24",
+  "off": 36,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148337640
+   ]
+  ],
+  "idx": 34,
+  "zh": "说到底不过是愚蠢的人类罢了。",
+  "zh_done": true
+ },
+ {
+  "id": "PR2.BIN@4",
+  "off": 4,
+  "size": 30,
+  "slot": 31,
+  "refs": [
+   [
+    "ptr",
+    2148337644
+   ]
+  ],
+  "idx": 35,
+  "zh": "就让他们见识一下我的力量吧。",
+  "zh_done": true
+ }
+]

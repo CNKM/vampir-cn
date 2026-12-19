@@ -1,0 +1,2067 @@
+{
+ "main_characters": [
+  {
+   "jp": "クリストファ",
+   "en": "Christopher",
+   "zh": "克里斯托弗"
+  },
+  {
+   "jp": "デュラン",
+   "en": "Duran",
+   "zh": "杜兰"
+  },
+  {
+   "jp": "ラガシュ",
+   "en": "Ragash",
+   "zh": "拉加什"
+  },
+  {
+   "jp": "ルサリィ",
+   "en": "Rusalie",
+   "zh": "露莎莉"
+  },
+  {
+   "jp": "システィーナ",
+   "en": "Sistina",
+   "zh": "希斯蒂娜"
+  },
+  {
+   "jp": "オルゴ",
+   "en": "Orgo",
+   "zh": "奥尔戈"
+  },
+  {
+   "jp": "ローゼ",
+   "en": "Rose",
+   "zh": "罗丝"
+  },
+  {
+   "jp": "ヴァラウール伯爵",
+   "en": "Count Valaur",
+   "zh": "瓦拉乌尔伯爵"
+  },
+  {
+   "jp": "ジョナサン・ハーカー",
+   "en": "Jonathan Harker",
+   "zh": "乔纳森·哈克"
+  },
+  {
+   "jp": "ジャック・セワード",
+   "en": "Jack Seward",
+   "zh": "杰克·苏厄德"
+  },
+  {
+   "jp": "アーサー・ホルムウッド",
+   "en": "Arthur Holmwood",
+   "zh": "亚瑟·霍姆伍德"
+  },
+  {
+   "jp": "クィンシー・モリス",
+   "en": "Quincey Morris",
+   "zh": "昆西·莫里斯"
+  },
+  {
+   "jp": "ヴァン・ヘルシング",
+   "en": "Van Helsing",
+   "zh": "范·海辛"
+  }
+ ],
+ "places": [
+  {
+   "jp": "メドヴェキア",
+   "en": "Medoekia",
+   "zh": "梅多基亚"
+  },
+  {
+   "jp": "カルシュタット",
+   "en": "Calstatt",
+   "zh": "卡尔施塔特"
+  },
+  {
+   "jp": "ロンドン",
+   "en": "London",
+   "zh": "伦敦"
+  },
+  {
+   "jp": "アイゼン",
+   "en": "Eisen",
+   "zh": "艾森"
+  },
+  {
+   "jp": "大英帝国",
+   "en": "the British Empire",
+   "zh": "大英帝国"
+  },
+  {
+   "jp": "ラコヴァ",
+   "en": "Rakova",
+   "zh": "拉科瓦"
+  },
+  {
+   "jp": "ピカデリィ",
+   "en": "Piccadilly",
+   "zh": "皮卡迪利"
+  },
+  {
+   "jp": "アムステルダム大学",
+   "en": "the University of Amsterdam",
+   "zh": "阿姆斯特丹大学"
+  }
+ ],
+ "terms": [
+  {
+   "jp": "ヴァンピール",
+   "en": "Vampir",
+   "zh": "血族",
+   "note": "The clan's own name for their race (game title). Keep distinct from 吸血鬼 / ヴァンパイア."
+  },
+  {
+   "jp": "吸血鬼",
+   "en": "vampire",
+   "zh": "吸血鬼",
+   "note": ""
+  },
+  {
+   "jp": "ヴァンパイア",
+   "en": "vampire",
+   "zh": "吸血鬼",
+   "note": ""
+  },
+  {
+   "jp": "ヴァンパイア・ハンター",
+   "en": "vampire hunter",
+   "zh": "吸血鬼猎人",
+   "note": "also ハンター \"hunter\""
+  },
+  {
+   "jp": "ノスフェラトゥ",
+   "en": "Nosferatu",
+   "zh": "诺斯费拉图",
+   "note": "Christopher's servants (people he has drained); plural Nosferatu."
+  },
+  {
+   "jp": "直系ノスフェラトゥ",
+   "en": "direct Nosferatu",
+   "zh": "直系诺斯费拉图",
+   "note": "drained by Christopher himself"
+  },
+  {
+   "jp": "従属ノスフェラトゥ",
+   "en": "subordinate Nosferatu",
+   "zh": "从属诺斯费拉图",
+   "note": "made by one of his servants"
+  },
+  {
+   "jp": "ダンピール",
+   "en": "Dhampir",
+   "zh": "丹皮尔",
+   "note": "Duran's servants."
+  },
+  {
+   "jp": "配下",
+   "en": "servant",
+   "zh": "手下",
+   "note": "a vampire's minion; 手下 = \"lackey\""
+  },
+  {
+   "jp": "使い魔",
+   "en": "familiar",
+   "zh": "使魔",
+   "note": ""
+  },
+  {
+   "jp": "臨界体力",
+   "en": "Critical Vitality",
+   "zh": "临界体力",
+   "note": "energy gathered to oppose Duran; 臨界体力値 = Critical Vitality"
+  },
+  {
+   "jp": "血流量",
+   "en": "Blood Flow",
+   "zh": "血流量",
+   "note": "stamina spent at night"
+  },
+  {
+   "jp": "ND進行度",
+   "en": "N/D Progress",
+   "zh": "N/D 转化度",
+   "note": "N = Nosferatu, D = Dhampir conversion"
+  },
+  {
+   "jp": "親密度",
+   "en": "Affinity",
+   "zh": "亲密度",
+   "note": "closeness with a resident (max 80)"
+  },
+  {
+   "jp": "筋力",
+   "en": "Strength",
+   "zh": "力量",
+   "note": ""
+  },
+  {
+   "jp": "知力",
+   "en": "Intellect",
+   "zh": "智力",
+   "note": ""
+  },
+  {
+   "jp": "魅力",
+   "en": "Charm",
+   "zh": "魅力",
+   "note": ""
+  },
+  {
+   "jp": "モラル",
+   "en": "Morality",
+   "zh": "道德",
+   "note": ""
+  },
+  {
+   "jp": "柊",
+   "en": "holly",
+   "zh": "冬青",
+   "note": "trap: blocks entry at night"
+  },
+  {
+   "jp": "にんにく",
+   "en": "garlic",
+   "zh": "大蒜",
+   "note": "trap"
+  },
+  {
+   "jp": "祭壇",
+   "en": "altar",
+   "zh": "祭坛",
+   "note": "trap: purifies servants"
+  },
+  {
+   "jp": "祝剣",
+   "en": "blessed sword",
+   "zh": "圣剑",
+   "note": ""
+  },
+  {
+   "jp": "聖水",
+   "en": "holy water",
+   "zh": "圣水",
+   "note": ""
+  },
+  {
+   "jp": "祝鏡",
+   "en": "blessed mirror",
+   "zh": "圣镜",
+   "note": ""
+  },
+  {
+   "jp": "聖杭",
+   "en": "holy stake",
+   "zh": "圣桩",
+   "note": ""
+  },
+  {
+   "jp": "棺",
+   "en": "coffin",
+   "zh": "棺材",
+   "note": ""
+  },
+  {
+   "jp": "浄化",
+   "en": "purify / purification",
+   "zh": "净化",
+   "note": ""
+  },
+  {
+   "jp": "吸血",
+   "en": "drink blood",
+   "zh": "吸血",
+   "note": "吸血する = to drink (someone's) blood"
+  },
+  {
+   "jp": "召喚",
+   "en": "summon",
+   "zh": "召唤",
+   "note": ""
+  },
+  {
+   "jp": "命令",
+   "en": "command",
+   "zh": "命令",
+   "note": ""
+  },
+  {
+   "jp": "コウモリ",
+   "en": "bat",
+   "zh": "蝙蝠",
+   "note": ""
+  },
+  {
+   "jp": "オオカミ",
+   "en": "wolf",
+   "zh": "狼",
+   "note": ""
+  },
+  {
+   "jp": "体力",
+   "en": "Vitality",
+   "zh": "体力",
+   "note": "HP of a character; UI abbreviation \"VIT\""
+  },
+  {
+   "jp": "伝令",
+   "en": "message",
+   "zh": "传令",
+   "note": "sending a message (order) to a servant; 伝令を送る = send a message"
+  },
+  {
+   "jp": "待機",
+   "en": "Wait",
+   "zh": "待机",
+   "note": "command name; 待機中 = \"Waiting\""
+  },
+  {
+   "jp": "居住地",
+   "en": "residence",
+   "zh": "居住地",
+   "note": ""
+  },
+  {
+   "jp": "変身",
+   "en": "transform",
+   "zh": "变身",
+   "note": "変身力 = Transform Power"
+  },
+  {
+   "jp": "棺桶暴き",
+   "en": "coffin raid",
+   "zh": "撬棺",
+   "note": "Van Helsing's daytime action"
+  },
+  {
+   "jp": "ロウィーナ",
+   "en": "Rowena",
+   "zh": "罗维娜",
+   "note": "Lady Rowena (ロウィーナ様), dead wife of the sealed lord (EP1)"
+  },
+  {
+   "jp": "ジュリエータ",
+   "en": "Julieta",
+   "zh": "朱丽叶塔",
+   "note": "A doll in Medoekia, treated as \"our child\" (M0 villager talk)."
+  },
+  {
+   "jp": "ベッケル",
+   "en": "Bekel",
+   "zh": "贝克尔",
+   "note": "Bakery in Calstatt (パン屋「ベッケル」 = Bekel bakery)."
+  },
+  {
+   "jp": "インヴォス",
+   "en": "Invos",
+   "zh": "因沃斯",
+   "note": "Diner in Calstatt (食堂「インヴォス」 = Invos diner)."
+  },
+  {
+   "jp": "ジャック・ザ・リパー",
+   "en": "Jack the Ripper",
+   "zh": "开膛手杰克",
+   "note": "London murderer rumoured in PR2."
+  },
+  {
+   "jp": "エプスタイン家",
+   "en": "the Epstein family",
+   "zh": "爱泼斯坦家",
+   "note": "London noble house (PR2)."
+  },
+  {
+   "jp": "ジョセフ",
+   "en": "Joseph",
+   "zh": "约瑟夫",
+   "note": "Lily's sweetheart in Calstatt (M1); keep distinct from the villager ヨーゼフ = Josef."
+  },
+  {
+   "jp": "霧",
+   "en": "mist",
+   "zh": "雾",
+   "note": ""
+  },
+  {
+   "jp": "支配図",
+   "en": "Domination Map",
+   "zh": "支配图",
+   "note": "screen showing who serves whom"
+  },
+  {
+   "jp": "噂",
+   "en": "rumor",
+   "zh": "传闻",
+   "note": ""
+  }
+ ],
+ "villagers": [
+  {
+   "chapter": "M0",
+   "index": 0,
+   "jp": "オルグ",
+   "en": "Olg",
+   "zh": "奥尔格",
+   "job_jp": "畑番"
+  },
+  {
+   "chapter": "M0",
+   "index": 1,
+   "jp": "エルヴィン",
+   "en": "Erwin",
+   "zh": "埃尔温",
+   "job_jp": "まきひろい"
+  },
+  {
+   "chapter": "M0",
+   "index": 2,
+   "jp": "ヒムラー",
+   "en": "Himmler",
+   "zh": "希姆勒",
+   "job_jp": "木くつ作り"
+  },
+  {
+   "chapter": "M0",
+   "index": 3,
+   "jp": "テオドール",
+   "en": "Theodor",
+   "zh": "特奥多尔",
+   "job_jp": "狩人"
+  },
+  {
+   "chapter": "M0",
+   "index": 4,
+   "jp": "サイラス",
+   "en": "Silas",
+   "zh": "赛拉斯",
+   "job_jp": "牧人"
+  },
+  {
+   "chapter": "M0",
+   "index": 5,
+   "jp": "アルダス",
+   "en": "Aldous",
+   "zh": "阿尔达斯",
+   "job_jp": "車大工"
+  },
+  {
+   "chapter": "M0",
+   "index": 6,
+   "jp": "ラモン",
+   "en": "Ramon",
+   "zh": "拉蒙",
+   "job_jp": "神父"
+  },
+  {
+   "chapter": "M0",
+   "index": 7,
+   "jp": "ハルク",
+   "en": "Halk",
+   "zh": "哈尔克",
+   "job_jp": "かじ屋"
+  },
+  {
+   "chapter": "M0",
+   "index": 8,
+   "jp": "オサイダ",
+   "en": "Osaida",
+   "zh": "奥赛达",
+   "job_jp": "猟場の番人"
+  },
+  {
+   "chapter": "M0",
+   "index": 9,
+   "jp": "ジュス",
+   "en": "Jus",
+   "zh": "朱斯",
+   "job_jp": "木工大工"
+  },
+  {
+   "chapter": "M0",
+   "index": 10,
+   "jp": "ヴェント",
+   "en": "Vent",
+   "zh": "文特",
+   "job_jp": "きこり"
+  },
+  {
+   "chapter": "M0",
+   "index": 11,
+   "jp": "クウェーグ",
+   "en": "Queeg",
+   "zh": "奎格",
+   "job_jp": "陶器作り"
+  },
+  {
+   "chapter": "M0",
+   "index": 12,
+   "jp": "ランケ",
+   "en": "Ranke",
+   "zh": "兰克",
+   "job_jp": "馬の世話"
+  },
+  {
+   "chapter": "M0",
+   "index": 13,
+   "jp": "オッティ",
+   "en": "Otti",
+   "zh": "奥蒂",
+   "job_jp": "釣り"
+  },
+  {
+   "chapter": "M0",
+   "index": 14,
+   "jp": "カトゥーサ",
+   "en": "Katusa",
+   "zh": "卡图萨",
+   "job_jp": "畑仕事"
+  },
+  {
+   "chapter": "M0",
+   "index": 15,
+   "jp": "レーン",
+   "en": "Lehn",
+   "zh": "莱恩",
+   "job_jp": "はたごや"
+  },
+  {
+   "chapter": "M0",
+   "index": 16,
+   "jp": "イオス",
+   "en": "Ios",
+   "zh": "伊奥斯",
+   "job_jp": "牛飼い"
+  },
+  {
+   "chapter": "M0",
+   "index": 17,
+   "jp": "サザーク",
+   "en": "Southwark",
+   "zh": "萨瑟克",
+   "job_jp": "酒造り"
+  },
+  {
+   "chapter": "M0",
+   "index": 18,
+   "jp": "ダイダロス",
+   "en": "Daedalus",
+   "zh": "代达罗斯",
+   "job_jp": "地主"
+  },
+  {
+   "chapter": "M0",
+   "index": 19,
+   "jp": "メイ",
+   "en": "May",
+   "zh": "梅",
+   "job_jp": "人形あそび"
+  },
+  {
+   "chapter": "M0",
+   "index": 20,
+   "jp": "サティ",
+   "en": "Sati",
+   "zh": "萨蒂",
+   "job_jp": "木の実あつめ"
+  },
+  {
+   "chapter": "M0",
+   "index": 21,
+   "jp": "ライザ",
+   "en": "Liza",
+   "zh": "莉莎",
+   "job_jp": "ハーブ摘み"
+  },
+  {
+   "chapter": "M0",
+   "index": 22,
+   "jp": "ミルティア",
+   "en": "Miltia",
+   "zh": "米尔蒂亚",
+   "job_jp": "はちみつ"
+  },
+  {
+   "chapter": "M0",
+   "index": 23,
+   "jp": "アズーシャ",
+   "en": "Azusha",
+   "zh": "阿祖莎",
+   "job_jp": "機織り"
+  },
+  {
+   "chapter": "M0",
+   "index": 24,
+   "jp": "セリア",
+   "en": "Celia",
+   "zh": "塞莉娅",
+   "job_jp": "ジャム作り"
+  },
+  {
+   "chapter": "M0",
+   "index": 25,
+   "jp": "ウェンディ",
+   "en": "Wendy",
+   "zh": "温蒂",
+   "job_jp": "洗濯女"
+  },
+  {
+   "chapter": "M0",
+   "index": 26,
+   "jp": "ヨハンナ",
+   "en": "Johanna",
+   "zh": "约翰娜",
+   "job_jp": "草刈り"
+  },
+  {
+   "chapter": "M0",
+   "index": 27,
+   "jp": "ヴェータ",
+   "en": "Veta",
+   "zh": "维塔",
+   "job_jp": "さいほう"
+  },
+  {
+   "chapter": "M0",
+   "index": 28,
+   "jp": "エミー",
+   "en": "Emmy",
+   "zh": "艾米",
+   "job_jp": "畑仕事"
+  },
+  {
+   "chapter": "M0",
+   "index": 29,
+   "jp": "ルイザ",
+   "en": "Luisa",
+   "zh": "路易莎",
+   "job_jp": "雑貨売り"
+  },
+  {
+   "chapter": "M0",
+   "index": 30,
+   "jp": "ルサリィ",
+   "en": "Rusalie",
+   "zh": "露莎莉",
+   "job_jp": "ヴァンピール"
+  },
+  {
+   "chapter": "M0",
+   "index": 31,
+   "jp": "ルサリィ",
+   "en": "Rusalie",
+   "zh": "露莎莉",
+   "job_jp": "ヴァンピール"
+  },
+  {
+   "chapter": "M0",
+   "index": 32,
+   "jp": "ルサリィ",
+   "en": "Rusalie",
+   "zh": "露莎莉",
+   "job_jp": "ヴァンピール"
+  },
+  {
+   "chapter": "M0",
+   "index": 33,
+   "jp": "ルサリィ",
+   "en": "Rusalie",
+   "zh": "露莎莉",
+   "job_jp": "ヴァンピール"
+  },
+  {
+   "chapter": "M0",
+   "index": 34,
+   "jp": "ルサリィ",
+   "en": "Rusalie",
+   "zh": "露莎莉",
+   "job_jp": "ヴァンピール"
+  },
+  {
+   "chapter": "M0",
+   "index": 35,
+   "jp": "ルサリィ",
+   "en": "Rusalie",
+   "zh": "露莎莉",
+   "job_jp": "ヴァンピール"
+  },
+  {
+   "chapter": "M0",
+   "index": 36,
+   "jp": "システィーナ",
+   "en": "Sistina",
+   "zh": "希斯蒂娜",
+   "job_jp": "バウバウ！"
+  },
+  {
+   "chapter": "M0",
+   "index": 37,
+   "jp": "オルゴ",
+   "en": "Orgo",
+   "zh": "奥尔戈",
+   "job_jp": "コウモリ"
+  },
+  {
+   "chapter": "M1",
+   "index": 0,
+   "jp": "ヨハン",
+   "en": "Johann",
+   "zh": "约翰",
+   "job_jp": "農家の子供"
+  },
+  {
+   "chapter": "M1",
+   "index": 1,
+   "jp": "リヒャルド",
+   "en": "Richard",
+   "zh": "理查德",
+   "job_jp": "ガラス工場の工員"
+  },
+  {
+   "chapter": "M1",
+   "index": 2,
+   "jp": "クルト",
+   "en": "Kurt",
+   "zh": "库尔特",
+   "job_jp": "市場の売り子"
+  },
+  {
+   "chapter": "M1",
+   "index": 3,
+   "jp": "ローベルト",
+   "en": "Robert",
+   "zh": "罗伯特",
+   "job_jp": "航海士見習い"
+  },
+  {
+   "chapter": "M1",
+   "index": 4,
+   "jp": "ルードヴィヒ",
+   "en": "Ludwig",
+   "zh": "路德维希",
+   "job_jp": "市長の息子"
+  },
+  {
+   "chapter": "M1",
+   "index": 5,
+   "jp": "アントン",
+   "en": "Anton",
+   "zh": "安东",
+   "job_jp": "職探しの青年"
+  },
+  {
+   "chapter": "M1",
+   "index": 6,
+   "jp": "ハインリヒ",
+   "en": "Heinrich",
+   "zh": "海因里希",
+   "job_jp": "見張り兵士"
+  },
+  {
+   "chapter": "M1",
+   "index": 7,
+   "jp": "ウェルテル",
+   "en": "Werther",
+   "zh": "维特",
+   "job_jp": "兵士"
+  },
+  {
+   "chapter": "M1",
+   "index": 8,
+   "jp": "ベルンハルト",
+   "en": "Bernhard",
+   "zh": "贝恩哈德",
+   "job_jp": "宝石店用心棒"
+  },
+  {
+   "chapter": "M1",
+   "index": 9,
+   "jp": "ミヒャエル",
+   "en": "Michael",
+   "zh": "米夏埃尔",
+   "job_jp": "パン屋「ベッケル」主人"
+  },
+  {
+   "chapter": "M1",
+   "index": 10,
+   "jp": "パウル",
+   "en": "Paul",
+   "zh": "保罗",
+   "job_jp": "郵便局員"
+  },
+  {
+   "chapter": "M1",
+   "index": 11,
+   "jp": "ブロメ",
+   "en": "Brome",
+   "zh": "布罗梅",
+   "job_jp": "旅行者"
+  },
+  {
+   "chapter": "M1",
+   "index": 12,
+   "jp": "カール",
+   "en": "Karl",
+   "zh": "卡尔",
+   "job_jp": "税関勤務"
+  },
+  {
+   "chapter": "M1",
+   "index": 13,
+   "jp": "フリードリヒ",
+   "en": "Friedrich",
+   "zh": "弗里德里希",
+   "job_jp": "海軍傭兵"
+  },
+  {
+   "chapter": "M1",
+   "index": 14,
+   "jp": "ヤーン",
+   "en": "Jahn",
+   "zh": "雅恩",
+   "job_jp": "カフェ「ヤーン」主人"
+  },
+  {
+   "chapter": "M1",
+   "index": 15,
+   "jp": "クラウス",
+   "en": "Klaus",
+   "zh": "克劳斯",
+   "job_jp": "海上保安庁勤務"
+  },
+  {
+   "chapter": "M1",
+   "index": 16,
+   "jp": "エルンスト",
+   "en": "Ernst",
+   "zh": "恩斯特",
+   "job_jp": "刃物屋主人"
+  },
+  {
+   "chapter": "M1",
+   "index": 17,
+   "jp": "ツィレ",
+   "en": "Zille",
+   "zh": "齐勒",
+   "job_jp": "農場主"
+  },
+  {
+   "chapter": "M1",
+   "index": 18,
+   "jp": "スチュアート",
+   "en": "Stuart",
+   "zh": "斯图尔特",
+   "job_jp": "スタンバーグ家若旦那"
+  },
+  {
+   "chapter": "M1",
+   "index": 19,
+   "jp": "エミール",
+   "en": "Emil",
+   "zh": "埃米尔",
+   "job_jp": "市場の商人"
+  },
+  {
+   "chapter": "M1",
+   "index": 20,
+   "jp": "エデュアルド",
+   "en": "Eduard",
+   "zh": "爱德华",
+   "job_jp": "飲んだくれ"
+  },
+  {
+   "chapter": "M1",
+   "index": 21,
+   "jp": "マイツ",
+   "en": "Maitz",
+   "zh": "迈茨",
+   "job_jp": "「サンスーシィ」主人"
+  },
+  {
+   "chapter": "M1",
+   "index": 22,
+   "jp": "トーマス",
+   "en": "Thomas",
+   "zh": "托马斯",
+   "job_jp": "海軍司令"
+  },
+  {
+   "chapter": "M1",
+   "index": 23,
+   "jp": "マルティン",
+   "en": "Martin",
+   "zh": "马丁",
+   "job_jp": "市庁舎役人"
+  },
+  {
+   "chapter": "M1",
+   "index": 24,
+   "jp": "キュルテン",
+   "en": "Kürten",
+   "zh": "屈尔滕",
+   "job_jp": "染料工場の工員"
+  },
+  {
+   "chapter": "M1",
+   "index": 25,
+   "jp": "ヘルマン",
+   "en": "Hermann",
+   "zh": "赫尔曼",
+   "job_jp": "海軍傭兵"
+  },
+  {
+   "chapter": "M1",
+   "index": 26,
+   "jp": "オスカー",
+   "en": "Oskar",
+   "zh": "奥斯卡",
+   "job_jp": "レストランのオーナー"
+  },
+  {
+   "chapter": "M1",
+   "index": 27,
+   "jp": "ハリー",
+   "en": "Harry",
+   "zh": "哈里",
+   "job_jp": "倉庫見張り"
+  },
+  {
+   "chapter": "M1",
+   "index": 28,
+   "jp": "アンリ",
+   "en": "Henri",
+   "zh": "昂利",
+   "job_jp": "森の番人"
+  },
+  {
+   "chapter": "M1",
+   "index": 29,
+   "jp": "ジェイド",
+   "en": "Jade",
+   "zh": "杰德",
+   "job_jp": "海軍パブマスター"
+  },
+  {
+   "chapter": "M1",
+   "index": 30,
+   "jp": "シュナイダー",
+   "en": "Schneider",
+   "zh": "施奈德",
+   "job_jp": "医者"
+  },
+  {
+   "chapter": "M1",
+   "index": 31,
+   "jp": "ロッソ",
+   "en": "Rosso",
+   "zh": "罗索",
+   "job_jp": "船乗り宿屋主人"
+  },
+  {
+   "chapter": "M1",
+   "index": 32,
+   "jp": "クレーガー",
+   "en": "Kröger",
+   "zh": "克勒格",
+   "job_jp": "カルシュタット市長"
+  },
+  {
+   "chapter": "M1",
+   "index": 33,
+   "jp": "レオポルド",
+   "en": "Leopold",
+   "zh": "利奥波德",
+   "job_jp": "食堂「インヴォス」店長"
+  },
+  {
+   "chapter": "M1",
+   "index": 34,
+   "jp": "ヨーゼフ",
+   "en": "Josef",
+   "zh": "约瑟夫",
+   "job_jp": "公会堂業務員"
+  },
+  {
+   "chapter": "M1",
+   "index": 35,
+   "jp": "ヴェッセリ",
+   "en": "Wesseli",
+   "zh": "韦塞利",
+   "job_jp": "ヴェッセリ商館支配人"
+  },
+  {
+   "chapter": "M1",
+   "index": 36,
+   "jp": "シュテラン",
+   "en": "Stelan",
+   "zh": "施特兰",
+   "job_jp": "輸送船船長"
+  },
+  {
+   "chapter": "M1",
+   "index": 37,
+   "jp": "マイヤー",
+   "en": "Meyer",
+   "zh": "迈耶",
+   "job_jp": "劇場支配人"
+  },
+  {
+   "chapter": "M1",
+   "index": 38,
+   "jp": "ヘルムート",
+   "en": "Helmut",
+   "zh": "赫尔穆特",
+   "job_jp": "家具屋"
+  },
+  {
+   "chapter": "M1",
+   "index": 39,
+   "jp": "ニコラウス",
+   "en": "Nikolaus",
+   "zh": "尼古劳斯",
+   "job_jp": "高級パン屋"
+  },
+  {
+   "chapter": "M1",
+   "index": 40,
+   "jp": "ヴォルフ",
+   "en": "Wolf",
+   "zh": "沃尔夫",
+   "job_jp": "退役軍人"
+  },
+  {
+   "chapter": "M1",
+   "index": 41,
+   "jp": "ディートリヒ",
+   "en": "Dietrich",
+   "zh": "迪特里希",
+   "job_jp": "墓守"
+  },
+  {
+   "chapter": "M1",
+   "index": 42,
+   "jp": "ロスナー",
+   "en": "Rosner",
+   "zh": "罗斯纳",
+   "job_jp": "貿易商"
+  },
+  {
+   "chapter": "M1",
+   "index": 43,
+   "jp": "デルヴァルト",
+   "en": "Dellwald",
+   "zh": "德尔瓦尔德",
+   "job_jp": "宝石商"
+  },
+  {
+   "chapter": "M1",
+   "index": 44,
+   "jp": "エヴァンス",
+   "en": "Evans",
+   "zh": "埃文斯",
+   "job_jp": "牧師"
+  },
+  {
+   "chapter": "M1",
+   "index": 45,
+   "jp": "スタンバーグ公",
+   "en": "Lord Stanberg",
+   "zh": "斯坦伯格公爵",
+   "job_jp": "スタンバーグ家当主"
+  },
+  {
+   "chapter": "M1",
+   "index": 46,
+   "jp": "フーゴー",
+   "en": "Hugo",
+   "zh": "雨果",
+   "job_jp": "灯台守"
+  },
+  {
+   "chapter": "M1",
+   "index": 47,
+   "jp": "マリー",
+   "en": "Marie",
+   "zh": "玛丽",
+   "job_jp": "子供"
+  },
+  {
+   "chapter": "M1",
+   "index": 48,
+   "jp": "ヘレーネ",
+   "en": "Helene",
+   "zh": "海伦娜",
+   "job_jp": "服屋"
+  },
+  {
+   "chapter": "M1",
+   "index": 49,
+   "jp": "シェリル",
+   "en": "Cheryl",
+   "zh": "谢丽尔",
+   "job_jp": "パン屋のまご娘"
+  },
+  {
+   "chapter": "M1",
+   "index": 50,
+   "jp": "テレーゼ",
+   "en": "Therese",
+   "zh": "特蕾泽",
+   "job_jp": "病弱な女性"
+  },
+  {
+   "chapter": "M1",
+   "index": 51,
+   "jp": "ルイーザ",
+   "en": "Luisa",
+   "zh": "路易莎",
+   "job_jp": "メイドの少女"
+  },
+  {
+   "chapter": "M1",
+   "index": 52,
+   "jp": "マルガレーテ",
+   "en": "Margarete",
+   "zh": "玛格丽特",
+   "job_jp": "市場の売り子"
+  },
+  {
+   "chapter": "M1",
+   "index": 53,
+   "jp": "ロミー",
+   "en": "Romy",
+   "zh": "罗米",
+   "job_jp": "花屋の娘"
+  },
+  {
+   "chapter": "M1",
+   "index": 54,
+   "jp": "アンナ",
+   "en": "Anna",
+   "zh": "安娜",
+   "job_jp": "雑貨屋の女主人"
+  },
+  {
+   "chapter": "M1",
+   "index": 55,
+   "jp": "アリサ",
+   "en": "Alisa",
+   "zh": "阿莉莎",
+   "job_jp": "ウェイトレス"
+  },
+  {
+   "chapter": "M1",
+   "index": 56,
+   "jp": "ハンス",
+   "en": "Hans",
+   "zh": "汉斯",
+   "job_jp": "海軍傭兵"
+  },
+  {
+   "chapter": "M1",
+   "index": 57,
+   "jp": "マレーネ",
+   "en": "Marlene",
+   "zh": "玛莲",
+   "job_jp": "高級ブティック店員"
+  },
+  {
+   "chapter": "M1",
+   "index": 58,
+   "jp": "クリスティーネ",
+   "en": "Christine",
+   "zh": "克里斯蒂娜",
+   "job_jp": "香水店店員"
+  },
+  {
+   "chapter": "M1",
+   "index": 59,
+   "jp": "クラウス夫人",
+   "en": "Mrs. Klaus",
+   "zh": "克劳斯夫人",
+   "job_jp": "役人の妻"
+  },
+  {
+   "chapter": "M1",
+   "index": 60,
+   "jp": "リリー",
+   "en": "Lily",
+   "zh": "莉莉",
+   "job_jp": "恋人を待つ女性"
+  },
+  {
+   "chapter": "M1",
+   "index": 61,
+   "jp": "ツィレ夫人",
+   "en": "Mrs. Zille",
+   "zh": "齐勒夫人",
+   "job_jp": "農場主の妻"
+  },
+  {
+   "chapter": "M1",
+   "index": 62,
+   "jp": "ロッテ",
+   "en": "Lotte",
+   "zh": "洛特",
+   "job_jp": "お針子"
+  },
+  {
+   "chapter": "M1",
+   "index": 63,
+   "jp": "デーメル",
+   "en": "Dehmel",
+   "zh": "德梅尔",
+   "job_jp": "オペラ歌手"
+  },
+  {
+   "chapter": "M1",
+   "index": 64,
+   "jp": "エマ",
+   "en": "Emma",
+   "zh": "艾玛",
+   "job_jp": "学校教師"
+  },
+  {
+   "chapter": "M1",
+   "index": 65,
+   "jp": "ヴェッセリ夫人",
+   "en": "Mrs. Wesseli",
+   "zh": "韦塞利夫人",
+   "job_jp": "貿易商夫人"
+  },
+  {
+   "chapter": "M1",
+   "index": 66,
+   "jp": "レンヤ夫人",
+   "en": "Mrs. Lenya",
+   "zh": "莱尼娅夫人",
+   "job_jp": "夫の帰りを待つ妻"
+  },
+  {
+   "chapter": "M1",
+   "index": 67,
+   "jp": "ヴィーネ夫人",
+   "en": "Mrs. Wiene",
+   "zh": "维内夫人",
+   "job_jp": "宿屋のおかみ"
+  },
+  {
+   "chapter": "M1",
+   "index": 68,
+   "jp": "スタンバーグ夫人",
+   "en": "Mrs. Stanberg",
+   "zh": "斯坦伯格夫人",
+   "job_jp": "スタンバーグ老婦人"
+  },
+  {
+   "chapter": "M1",
+   "index": 69,
+   "jp": "シュナイダー夫人",
+   "en": "Mrs. Schneider",
+   "zh": "施奈德夫人",
+   "job_jp": "医者の妻"
+  },
+  {
+   "chapter": "M2",
+   "index": 0,
+   "jp": "ジェレミー",
+   "en": "Jeremy",
+   "zh": "杰里米",
+   "job_jp": "大道芸人"
+  },
+  {
+   "chapter": "M2",
+   "index": 1,
+   "jp": "ウォーリー",
+   "en": "Wally",
+   "zh": "沃利",
+   "job_jp": "放浪者"
+  },
+  {
+   "chapter": "M2",
+   "index": 2,
+   "jp": "オリバー",
+   "en": "Oliver",
+   "zh": "奥利弗",
+   "job_jp": "パブの客"
+  },
+  {
+   "chapter": "M2",
+   "index": 3,
+   "jp": "マシュー",
+   "en": "Matthew",
+   "zh": "马修",
+   "job_jp": "教師"
+  },
+  {
+   "chapter": "M2",
+   "index": 4,
+   "jp": "スタンリー",
+   "en": "Stanley",
+   "zh": "斯坦利",
+   "job_jp": "博物館館長"
+  },
+  {
+   "chapter": "M2",
+   "index": 5,
+   "jp": "ウェイン",
+   "en": "Wayne",
+   "zh": "韦恩",
+   "job_jp": "子供"
+  },
+  {
+   "chapter": "M2",
+   "index": 6,
+   "jp": "ギルバート",
+   "en": "Gilbert",
+   "zh": "吉尔伯特",
+   "job_jp": "ロンドン市長"
+  },
+  {
+   "chapter": "M2",
+   "index": 7,
+   "jp": "コリン",
+   "en": "Colin",
+   "zh": "科林",
+   "job_jp": "警察官"
+  },
+  {
+   "chapter": "M2",
+   "index": 8,
+   "jp": "パトリック",
+   "en": "Patrick",
+   "zh": "帕特里克",
+   "job_jp": "監獄の囚人"
+  },
+  {
+   "chapter": "M2",
+   "index": 9,
+   "jp": "ダレル",
+   "en": "Darrell",
+   "zh": "达雷尔",
+   "job_jp": "仕立て屋"
+  },
+  {
+   "chapter": "M2",
+   "index": 10,
+   "jp": "トム",
+   "en": "Tom",
+   "zh": "汤姆",
+   "job_jp": "乗り合い馬車の御者"
+  },
+  {
+   "chapter": "M2",
+   "index": 11,
+   "jp": "グレアム",
+   "en": "Graham",
+   "zh": "格雷厄姆",
+   "job_jp": "美術品鑑定士"
+  },
+  {
+   "chapter": "M2",
+   "index": 12,
+   "jp": "ランス",
+   "en": "Lance",
+   "zh": "兰斯",
+   "job_jp": "陸軍作戦司令"
+  },
+  {
+   "chapter": "M2",
+   "index": 13,
+   "jp": "ルーク",
+   "en": "Luke",
+   "zh": "卢克",
+   "job_jp": "職業斡旋業"
+  },
+  {
+   "chapter": "M2",
+   "index": 14,
+   "jp": "ブラッドフォード",
+   "en": "Bradford",
+   "zh": "布拉德福德",
+   "job_jp": "結婚相談士"
+  },
+  {
+   "chapter": "M2",
+   "index": 15,
+   "jp": "ピーター",
+   "en": "Peter",
+   "zh": "彼得",
+   "job_jp": "大工"
+  },
+  {
+   "chapter": "M2",
+   "index": 16,
+   "jp": "ディーン",
+   "en": "Dean",
+   "zh": "迪恩",
+   "job_jp": "時計工"
+  },
+  {
+   "chapter": "M2",
+   "index": 17,
+   "jp": "クロード",
+   "en": "Claude",
+   "zh": "克劳德",
+   "job_jp": "神経科医"
+  },
+  {
+   "chapter": "M2",
+   "index": 18,
+   "jp": "レニー",
+   "en": "Lenny",
+   "zh": "伦尼",
+   "job_jp": "皮なめし職人"
+  },
+  {
+   "chapter": "M2",
+   "index": 19,
+   "jp": "ジェラルド",
+   "en": "Gerald",
+   "zh": "杰拉尔德",
+   "job_jp": "食器デザイナー"
+  },
+  {
+   "chapter": "M2",
+   "index": 20,
+   "jp": "トニー",
+   "en": "Tony",
+   "zh": "托尼",
+   "job_jp": "金具屋"
+  },
+  {
+   "chapter": "M2",
+   "index": 21,
+   "jp": "カート",
+   "en": "Kurt",
+   "zh": "库尔特",
+   "job_jp": "煙草商"
+  },
+  {
+   "chapter": "M2",
+   "index": 22,
+   "jp": "クレメント",
+   "en": "Clement",
+   "zh": "克莱门特",
+   "job_jp": "紳士帽子屋"
+  },
+  {
+   "chapter": "M2",
+   "index": 23,
+   "jp": "パーシー",
+   "en": "Percy",
+   "zh": "珀西",
+   "job_jp": "仕立て屋"
+  },
+  {
+   "chapter": "M2",
+   "index": 24,
+   "jp": "マーク",
+   "en": "Mark",
+   "zh": "马克",
+   "job_jp": "靴屋"
+  },
+  {
+   "chapter": "M2",
+   "index": 25,
+   "jp": "クレイグ",
+   "en": "Craig",
+   "zh": "克雷格",
+   "job_jp": "時計屋"
+  },
+  {
+   "chapter": "M2",
+   "index": 26,
+   "jp": "ウォーレン",
+   "en": "Warren",
+   "zh": "沃伦",
+   "job_jp": "眼鏡屋"
+  },
+  {
+   "chapter": "M2",
+   "index": 27,
+   "jp": "ロビン",
+   "en": "Robin",
+   "zh": "罗宾",
+   "job_jp": "理髪師"
+  },
+  {
+   "chapter": "M2",
+   "index": 28,
+   "jp": "セシル",
+   "en": "Cecil",
+   "zh": "塞西尔",
+   "job_jp": "石けん屋"
+  },
+  {
+   "chapter": "M2",
+   "index": 29,
+   "jp": "ブライアン",
+   "en": "Brian",
+   "zh": "布莱恩",
+   "job_jp": "お茶売り"
+  },
+  {
+   "chapter": "M2",
+   "index": 30,
+   "jp": "ルイス",
+   "en": "Lewis",
+   "zh": "刘易斯",
+   "job_jp": "作家"
+  },
+  {
+   "chapter": "M2",
+   "index": 31,
+   "jp": "ロバート",
+   "en": "Robert",
+   "zh": "罗伯特",
+   "job_jp": "本屋"
+  },
+  {
+   "chapter": "M2",
+   "index": 32,
+   "jp": "スコット",
+   "en": "Scott",
+   "zh": "斯科特",
+   "job_jp": "酒屋"
+  },
+  {
+   "chapter": "M2",
+   "index": 33,
+   "jp": "アーネスト",
+   "en": "Ernest",
+   "zh": "欧内斯特",
+   "job_jp": "ウェイター"
+  },
+  {
+   "chapter": "M2",
+   "index": 34,
+   "jp": "ダドリー",
+   "en": "Dudley",
+   "zh": "达德利",
+   "job_jp": "宿屋"
+  },
+  {
+   "chapter": "M2",
+   "index": 35,
+   "jp": "エプスタイン",
+   "en": "Epstein",
+   "zh": "爱泼斯坦",
+   "job_jp": "伯爵"
+  },
+  {
+   "chapter": "M2",
+   "index": 36,
+   "jp": "フィリップ",
+   "en": "Philip",
+   "zh": "菲利普",
+   "job_jp": "ディーラー"
+  },
+  {
+   "chapter": "M2",
+   "index": 37,
+   "jp": "フランク",
+   "en": "Frank",
+   "zh": "弗兰克",
+   "job_jp": "風景画家"
+  },
+  {
+   "chapter": "M2",
+   "index": 38,
+   "jp": "ショーン",
+   "en": "Sean",
+   "zh": "肖恩",
+   "job_jp": "前衛芸術家"
+  },
+  {
+   "chapter": "M2",
+   "index": 39,
+   "jp": "ジャスティン",
+   "en": "Justin",
+   "zh": "贾斯汀",
+   "job_jp": "銀行員"
+  },
+  {
+   "chapter": "M2",
+   "index": 40,
+   "jp": "ラルフ",
+   "en": "Ralph",
+   "zh": "拉尔夫",
+   "job_jp": "図書館司書"
+  },
+  {
+   "chapter": "M2",
+   "index": 41,
+   "jp": "エイブラハム",
+   "en": "Abraham",
+   "zh": "亚伯拉罕",
+   "job_jp": "貸しボート屋"
+  },
+  {
+   "chapter": "M2",
+   "index": 42,
+   "jp": "クエンティン",
+   "en": "Quentin",
+   "zh": "昆廷",
+   "job_jp": "医者"
+  },
+  {
+   "chapter": "M2",
+   "index": 43,
+   "jp": "ウィルフレッド",
+   "en": "Wilfred",
+   "zh": "威尔弗雷德",
+   "job_jp": "質屋"
+  },
+  {
+   "chapter": "M2",
+   "index": 44,
+   "jp": "フランシス",
+   "en": "Francis",
+   "zh": "弗朗西斯",
+   "job_jp": "骨董屋"
+  },
+  {
+   "chapter": "M2",
+   "index": 45,
+   "jp": "アンソニー",
+   "en": "Anthony",
+   "zh": "安东尼",
+   "job_jp": "宝飾店"
+  },
+  {
+   "chapter": "M2",
+   "index": 46,
+   "jp": "ニック",
+   "en": "Nick",
+   "zh": "尼克",
+   "job_jp": "労働者"
+  },
+  {
+   "chapter": "M2",
+   "index": 47,
+   "jp": "アーサー",
+   "en": "Arthur",
+   "zh": "亚瑟",
+   "job_jp": "サロン美容師"
+  },
+  {
+   "chapter": "M2",
+   "index": 48,
+   "jp": "ダニエル",
+   "en": "Daniel",
+   "zh": "丹尼尔",
+   "job_jp": "接着剤工場の工員"
+  },
+  {
+   "chapter": "M2",
+   "index": 49,
+   "jp": "マルコム",
+   "en": "Malcolm",
+   "zh": "马尔科姆",
+   "job_jp": "食肉加工場の工員"
+  },
+  {
+   "chapter": "M2",
+   "index": 50,
+   "jp": "テッド",
+   "en": "Ted",
+   "zh": "特德",
+   "job_jp": "マッチ工場の工員"
+  },
+  {
+   "chapter": "M2",
+   "index": 51,
+   "jp": "マックス",
+   "en": "Max",
+   "zh": "马克斯",
+   "job_jp": "？？？"
+  },
+  {
+   "chapter": "M2",
+   "index": 52,
+   "jp": "ティム",
+   "en": "Tim",
+   "zh": "蒂姆",
+   "job_jp": "子供"
+  },
+  {
+   "chapter": "M2",
+   "index": 53,
+   "jp": "フィン",
+   "en": "Finn",
+   "zh": "芬恩",
+   "job_jp": "探偵"
+  },
+  {
+   "chapter": "M2",
+   "index": 54,
+   "jp": "ブルース",
+   "en": "Bruce",
+   "zh": "布鲁斯",
+   "job_jp": "慈善協会理事"
+  },
+  {
+   "chapter": "M2",
+   "index": 55,
+   "jp": "ノーマン",
+   "en": "Norman",
+   "zh": "诺曼",
+   "job_jp": "国会議員"
+  },
+  {
+   "chapter": "M2",
+   "index": 56,
+   "jp": "アイザック",
+   "en": "Isaac",
+   "zh": "艾萨克",
+   "job_jp": "思想家"
+  },
+  {
+   "chapter": "M2",
+   "index": 57,
+   "jp": "フェリックス",
+   "en": "Felix",
+   "zh": "菲利克斯",
+   "job_jp": "科学者"
+  },
+  {
+   "chapter": "M2",
+   "index": 58,
+   "jp": "レックス",
+   "en": "Rex",
+   "zh": "雷克斯",
+   "job_jp": "役者"
+  },
+  {
+   "chapter": "M2",
+   "index": 59,
+   "jp": "マーヴィン",
+   "en": "Marvin",
+   "zh": "马文",
+   "job_jp": "男爵"
+  },
+  {
+   "chapter": "M2",
+   "index": 60,
+   "jp": "モーリス",
+   "en": "Maurice",
+   "zh": "莫里斯",
+   "job_jp": "鉄道会社社長"
+  },
+  {
+   "chapter": "M2",
+   "index": 61,
+   "jp": "グレゴリー",
+   "en": "Gregory",
+   "zh": "格雷戈里",
+   "job_jp": "新聞記者"
+  },
+  {
+   "chapter": "M2",
+   "index": 62,
+   "jp": "アンジェラ",
+   "en": "Angela",
+   "zh": "安吉拉",
+   "job_jp": "雑貨屋"
+  },
+  {
+   "chapter": "M2",
+   "index": 63,
+   "jp": "アグネス",
+   "en": "Agnes",
+   "zh": "阿格尼丝",
+   "job_jp": "掃除女"
+  },
+  {
+   "chapter": "M2",
+   "index": 64,
+   "jp": "クローディア",
+   "en": "Claudia",
+   "zh": "克劳迪娅",
+   "job_jp": "洗濯女"
+  },
+  {
+   "chapter": "M2",
+   "index": 65,
+   "jp": "モード",
+   "en": "Maud",
+   "zh": "莫德",
+   "job_jp": "乳母"
+  },
+  {
+   "chapter": "M2",
+   "index": 66,
+   "jp": "ソニア",
+   "en": "Sonia",
+   "zh": "索妮娅",
+   "job_jp": "街頭の女"
+  },
+  {
+   "chapter": "M2",
+   "index": 67,
+   "jp": "ウィニフレッド",
+   "en": "Winifred",
+   "zh": "温妮弗雷德",
+   "job_jp": "電話交換士"
+  },
+  {
+   "chapter": "M2",
+   "index": 68,
+   "jp": "シルヴィア",
+   "en": "Sylvia",
+   "zh": "西尔维娅",
+   "job_jp": "事務員"
+  },
+  {
+   "chapter": "M2",
+   "index": 69,
+   "jp": "パティ",
+   "en": "Patty",
+   "zh": "帕蒂",
+   "job_jp": "カップ店"
+  },
+  {
+   "chapter": "M2",
+   "index": 70,
+   "jp": "ヴィヴィアン",
+   "en": "Vivian",
+   "zh": "薇薇安",
+   "job_jp": "社交界の女"
+  },
+  {
+   "chapter": "M2",
+   "index": 71,
+   "jp": "ブリジット",
+   "en": "Bridget",
+   "zh": "布丽吉特",
+   "job_jp": "慈善家夫人"
+  },
+  {
+   "chapter": "M2",
+   "index": 72,
+   "jp": "シャーロット",
+   "en": "Charlotte",
+   "zh": "夏洛特",
+   "job_jp": "中流家庭の夫人"
+  },
+  {
+   "chapter": "M2",
+   "index": 73,
+   "jp": "メアリ",
+   "en": "Mary",
+   "zh": "玛丽",
+   "job_jp": "学生"
+  },
+  {
+   "chapter": "M2",
+   "index": 74,
+   "jp": "マイク",
+   "en": "Mike",
+   "zh": "迈克",
+   "job_jp": "学生"
+  },
+  {
+   "chapter": "M2",
+   "index": 75,
+   "jp": "ロバータ",
+   "en": "Roberta",
+   "zh": "罗伯塔",
+   "job_jp": "布地デザイナー"
+  },
+  {
+   "chapter": "M2",
+   "index": 76,
+   "jp": "ステラ",
+   "en": "Stella",
+   "zh": "斯特拉",
+   "job_jp": "シスター"
+  },
+  {
+   "chapter": "M2",
+   "index": 77,
+   "jp": "ベリンダ",
+   "en": "Belinda",
+   "zh": "贝琳达",
+   "job_jp": "画家"
+  },
+  {
+   "chapter": "M2",
+   "index": 78,
+   "jp": "サマンサ",
+   "en": "Samantha",
+   "zh": "萨曼莎",
+   "job_jp": "看護婦"
+  },
+  {
+   "chapter": "M2",
+   "index": 79,
+   "jp": "ヴァージニア",
+   "en": "Virginia",
+   "zh": "弗吉尼娅",
+   "job_jp": "マダム"
+  },
+  {
+   "chapter": "M2",
+   "index": 80,
+   "jp": "ジル",
+   "en": "Jill",
+   "zh": "吉尔",
+   "job_jp": "子供"
+  },
+  {
+   "chapter": "M2",
+   "index": 81,
+   "jp": "ヘンリエッタ",
+   "en": "Henrietta",
+   "zh": "亨丽埃塔",
+   "job_jp": "男爵夫人"
+  },
+  {
+   "chapter": "M2",
+   "index": 82,
+   "jp": "ローゼ",
+   "en": "Rose",
+   "zh": "罗丝",
+   "job_jp": "伯爵令嬢"
+  },
+  {
+   "chapter": "M2",
+   "index": 83,
+   "jp": "クロチルド",
+   "en": "Clotilde",
+   "zh": "克洛蒂尔德",
+   "job_jp": "フランス人旅行者"
+  },
+  {
+   "chapter": "M2",
+   "index": 84,
+   "jp": "ニコール",
+   "en": "Nicole",
+   "zh": "妮可",
+   "job_jp": "ウェイトレス"
+  },
+  {
+   "chapter": "M2",
+   "index": 85,
+   "jp": "ジャニス",
+   "en": "Janis",
+   "zh": "贾妮丝",
+   "job_jp": "パブの客"
+  },
+  {
+   "chapter": "M2",
+   "index": 86,
+   "jp": "アガサ",
+   "en": "Agatha",
+   "zh": "阿加莎",
+   "job_jp": "料理女"
+  },
+  {
+   "chapter": "M2",
+   "index": 87,
+   "jp": "マーサ",
+   "en": "Martha",
+   "zh": "玛莎",
+   "job_jp": "工場労働者"
+  },
+  {
+   "chapter": "M2",
+   "index": 88,
+   "jp": "ローダ",
+   "en": "Rhoda",
+   "zh": "罗达",
+   "job_jp": "工場労働者"
+  },
+  {
+   "chapter": "M2",
+   "index": 89,
+   "jp": "ベッキー",
+   "en": "Becky",
+   "zh": "贝姬",
+   "job_jp": "石けん屋"
+  },
+  {
+   "chapter": "M2",
+   "index": 90,
+   "jp": "ローナ",
+   "en": "Lorna",
+   "zh": "洛娜",
+   "job_jp": "老婆"
+  },
+  {
+   "chapter": "M2",
+   "index": 91,
+   "jp": "ポーリーン",
+   "en": "Pauline",
+   "zh": "波琳",
+   "job_jp": "子供"
+  },
+  {
+   "chapter": "M2",
+   "index": 92,
+   "jp": "ネリー",
+   "en": "Nellie",
+   "zh": "内莉",
+   "job_jp": "ホステス"
+  },
+  {
+   "chapter": "M2",
+   "index": 93,
+   "jp": "セーラ",
+   "en": "Sarah",
+   "zh": "莎拉",
+   "job_jp": "靴屋"
+  },
+  {
+   "chapter": "M2",
+   "index": 94,
+   "jp": "アンナ",
+   "en": "Anna",
+   "zh": "安娜",
+   "job_jp": "観光客"
+  },
+  {
+   "chapter": "M2",
+   "index": 95,
+   "jp": "ヴァネッサ",
+   "en": "Vanessa",
+   "zh": "瓦妮莎",
+   "job_jp": "宿屋の女主人"
+  },
+  {
+   "chapter": "M2",
+   "index": 96,
+   "jp": "ベス",
+   "en": "Beth",
+   "zh": "贝丝",
+   "job_jp": "田舎少女"
+  },
+  {
+   "chapter": "M2",
+   "index": 97,
+   "jp": "マデリーン",
+   "en": "Madeline",
+   "zh": "玛德琳",
+   "job_jp": "下宿屋老婆"
+  },
+  {
+   "chapter": "M2",
+   "index": 98,
+   "jp": "クリオ",
+   "en": "Clio",
+   "zh": "克利奥",
+   "job_jp": "婦人帽子屋"
+  },
+  {
+   "chapter": "M2",
+   "index": 99,
+   "jp": "アニタ",
+   "en": "Anita",
+   "zh": "阿妮塔",
+   "job_jp": "酒屋の女房"
+  }
+ ]
+}
